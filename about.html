@@ -1,16 +1,31 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-355ESVVE6D');
-</script>
   <meta charset="utf-8" />
+<!-- Google: consent defaults, AdSense and Analytics, the same on every Koalaspies page -->
+  <meta name="google-adsense-account" content="ca-pub-7047447363586796">
+  <!-- Consent Mode v2 (same as modernenglish.au): ad and analytics cookies start "denied" for
+       visitors in the EEA, UK and Switzerland until they accept Google's consent message
+       (AdSense › Privacy & messaging). Everyone else starts "granted". -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+  </script>
+  <!-- Google AdSense (same account as modernenglish.au) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7047447363586796"
+          crossorigin="anonymous"></script>
+  <!-- Google Analytics (Koalaspies' own property) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-355ESVVE6D');
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2718%27 fill=%27%2314161c%27/%3E%3Cg fill=%27%23f8fafc%27%3E%3Ccircle cx=%2726%27 cy=%2734%27 r=%2713%27/%3E%3Ccircle cx=%2774%27 cy=%2734%27 r=%2713%27/%3E%3Ccircle cx=%2750%27 cy=%2758%27 r=%2726%27/%3E%3C/g%3E%3Cellipse cx=%2750%27 cy=%2758%27 rx=%278%27 ry=%276%27 fill=%27%2314161c%27/%3E%3C/svg%3E">
   <title>About Koalaspies · Free Classroom &amp; Party Games by an English Teacher</title>
@@ -499,26 +514,6 @@
     /* ===== AD SLOTS =====
        Hidden until an AdSense <ins> is pasted in; once live, the slot keeps
        its height so the page doesn't jump while the ad loads. */
-    .ad-slot {
-      max-width: var(--col);
-      margin: 0 auto 54px;
-      text-align: center;
-      min-height: 280px;
-    }
-    .ad-slot:not(:has(ins)) { display: none; }
-    .ad-slot::before {
-      content: "Advertisement";
-      display: block;
-      font-size: .64rem;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-      color: var(--faint);
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-    .ad-slot ins { display: block; }
-    ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
-    @media (min-width: 768px) { .ad-slot { min-height: 120px; } }
 
     /* ===== FOOTER NOTICE ===== */
     .footer-note {
@@ -531,7 +526,7 @@
     .footer-note a { color: rgba(248,250,252,.85); }
 
     @media print {
-      header::before, .ad-slot, .house-ad, footer { display: none !important; }
+      header::before, .house-ad, footer { display: none !important; }
       body { background: #fff; }
       h1 { animation: none; }
     }
@@ -648,12 +643,10 @@
   </style>
 <style id="ks-sister-css">
   /* Modern English Australia links: a quiet line under the header and one at the bottom.
-     Colours come from the page itself (inherit + opacity) so they suit light and dark pages. */
-  .ks-sister-top { display: table; margin: 8px auto; padding: 3px 14px; border-radius: 999px;
-    font: 500 .78rem/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 0; text-transform: none;
-    text-align: center; color: #2b2f3a; background: rgba(255,255,255,.72);
-    box-shadow: 0 1px 2px rgba(0,0,0,.08); position: relative; z-index: 2; max-width: calc(100% - 32px); }
-  .ks-sister-top a { color: #1d4ed8; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+     Plain text links, coloured to suit each page. */
+  .ks-sister-top { margin: 10px auto 0; padding: 0 16px; text-align: center;
+    font: 500 .85rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--muted, #4d5068); }
+  .ks-sister-top a { color: var(--accent, #1d4ed8); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
   .ks-sister-foot a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
   .ks-sister-top a:hover, .ks-sister-foot a:hover { opacity: 1; text-decoration-thickness: 2px; }
   .ks-sister-foot { display: block; text-align: center; font-size: .85rem; line-height: 1.5;
@@ -743,7 +736,7 @@
       other rather than staring at their own screens.</p>
     <p>The inspiration is old-style game shows, board games round the kitchen table and the brain games people
       have always played to pass the time. Play brings a room together, and it gets people talking, even shy
-      students and reluctant party guests. I write about this on the <a href="blog.html">Koalaspies blog</a>.</p>
+      students and reluctant party guests. I write about this on the <a href="https://modernenglish.au/blog.html" rel="noopener">Modern English Australia blog</a>, and each game has a <a href="guides/">how-to-play guide</a>.</p>
 
     <h2 id="how">How the games work</h2>
     <ul>
@@ -761,13 +754,13 @@
     <ul class="game-list">
       <li><span class="tag party">Party</span><a href="ibegtodiffer/i-beg-to-differ.html">I Beg to Differ</a>
         — a 1920s dinner-party game about disagreeing politely.</li>
-      <li><span class="tag party">Party</span><a href="misscongeniality/game.html">What Would Miss Congeniality Say?</a>
+      <li><span class="tag party">Party</span><a href="misscongeniality/pageant-question-game.html">Miss Congeniality</a>
         — a pageant-style game show for answering big questions on the spot.</li>
       <li><span class="tag family">Family</span><a href="topgame/guessthetop.html">Guess the Top 5</a>
         — an old-fashioned team guessing game, best with someone playing host.</li>
-      <li><span class="tag party">Party</span><a href="tictactoe/smalltalkspeakinggame.html">Small Talk Noughts &amp; Crosses</a>
+      <li><span class="tag party">Party</span><a href="tictactoe/speakingnoughtsandcrosses.html">Speaking Noughts &amp; Crosses</a>
         — answer a quick question to claim your square.</li>
-      <li><span class="tag party">Party</span><a href="whatmattersmost/criticalthinkingandspeaking.html">What Matters Most!</a>
+      <li><span class="tag party">Party</span><a href="whatmattersmost/whatmattersmost.html">What Matters Most</a>
         — pop a balloon, get a topic, and explain why it matters.</li>
     </ul>
     <p><a href="party-family-games.html">See all party &amp; family games →</a></p>
@@ -775,8 +768,8 @@
     <h3>Brain &amp; revision games</h3>
     <p>Memory matching and thinking games for revision, alone or head-to-head.</p>
     <ul class="game-list">
-      <li><span class="tag brain">Brain</span><a href="Itsexistential/itsexistential.html">It's Existential!</a>
-        — deep questions answered in the voice of a philosopher, writer or celebrity.</li>
+      <li><span class="tag brain">Brain</span><a href="spintheexistentialwheel/spintheexistentialwheel.html">Spin the Existential Wheel</a>
+        — spin for a famous quote, say what it means to you and win beads for good answers.</li>
       <li><span class="tag k12">Revision</span><a href="chemistrytablechallenge/k12game.html">Chemistry: The Periodic Table</a>
         — match element symbols, uses, ores, formulas and reactions.</li>
       <li><span class="tag k12">Revision</span><a href="Japanese/kanjigame.html">Japanese: Your First 800 Kanji</a>
@@ -819,7 +812,7 @@
     </div>
     <div class="footer-nav">
       <a href="about.html" aria-current="page">About</a>
-      <a href="blog.html">Blog</a>
+      <a href="guides/">Game guides</a>
       <a href="privacy.html">Privacy &amp; Cookies</a>
       <a href="privacy.html#disclaimer">Disclaimer</a>
       <a href="mailto:KoalaSpiesSydney@outlook.com">Contact</a>

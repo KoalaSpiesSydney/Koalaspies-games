@@ -1,16 +1,31 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-355ESVVE6D');
-</script>
   <meta charset="utf-8" />
+<!-- Google: consent defaults, AdSense and Analytics, the same on every Koalaspies page -->
+  <meta name="google-adsense-account" content="ca-pub-7047447363586796">
+  <!-- Consent Mode v2 (same as modernenglish.au): ad and analytics cookies start "denied" for
+       visitors in the EEA, UK and Switzerland until they accept Google's consent message
+       (AdSense › Privacy & messaging). Everyone else starts "granted". -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+  </script>
+  <!-- Google AdSense (same account as modernenglish.au) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7047447363586796"
+          crossorigin="anonymous"></script>
+  <!-- Google Analytics (Koalaspies' own property) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-355ESVVE6D');
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2718%27 fill=%27%2314161c%27/%3E%3Cg fill=%27%23f8fafc%27%3E%3Ccircle cx=%2726%27 cy=%2734%27 r=%2713%27/%3E%3Ccircle cx=%2774%27 cy=%2734%27 r=%2713%27/%3E%3Ccircle cx=%2750%27 cy=%2758%27 r=%2726%27/%3E%3C/g%3E%3Cellipse cx=%2750%27 cy=%2758%27 rx=%278%27 ry=%276%27 fill=%27%2314161c%27/%3E%3C/svg%3E">
   <title>Privacy, Cookies &amp; Disclaimer · Koalaspies</title>
@@ -469,26 +484,6 @@
     /* ===== AD SLOTS =====
        Hidden until an AdSense <ins> is pasted in; once live, the slot keeps
        its height so the page doesn't jump while the ad loads. */
-    .ad-slot {
-      max-width: var(--col);
-      margin: 0 auto 54px;
-      text-align: center;
-      min-height: 280px;
-    }
-    .ad-slot:not(:has(ins)) { display: none; }
-    .ad-slot::before {
-      content: "Advertisement";
-      display: block;
-      font-size: .64rem;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-      color: var(--faint);
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-    .ad-slot ins { display: block; }
-    ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
-    @media (min-width: 768px) { .ad-slot { min-height: 120px; } }
 
     /* ===== FOOTER NOTICE ===== */
     .footer-note {
@@ -501,7 +496,7 @@
     .footer-note a { color: rgba(248,250,252,.85); }
 
     @media print {
-      header::before, .ad-slot, .house-ad, footer { display: none !important; }
+      header::before, .house-ad, footer { display: none !important; }
       body { background: #fff; }
       h1 { animation: none; }
     }
@@ -619,12 +614,10 @@
   </style>
 <style id="ks-sister-css">
   /* Modern English Australia links: a quiet line under the header and one at the bottom.
-     Colours come from the page itself (inherit + opacity) so they suit light and dark pages. */
-  .ks-sister-top { display: table; margin: 8px auto; padding: 3px 14px; border-radius: 999px;
-    font: 500 .78rem/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 0; text-transform: none;
-    text-align: center; color: #2b2f3a; background: rgba(255,255,255,.72);
-    box-shadow: 0 1px 2px rgba(0,0,0,.08); position: relative; z-index: 2; max-width: calc(100% - 32px); }
-  .ks-sister-top a { color: #1d4ed8; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+     Plain text links, coloured to suit each page. */
+  .ks-sister-top { margin: 10px auto 0; padding: 0 16px; text-align: center;
+    font: 500 .85rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--muted, #4d5068); }
+  .ks-sister-top a { color: var(--accent, #1d4ed8); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
   .ks-sister-foot a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
   .ks-sister-top a:hover, .ks-sister-foot a:hover { opacity: 1; text-decoration-thickness: 2px; }
   .ks-sister-foot { display: block; text-align: center; font-size: .85rem; line-height: 1.5;
@@ -791,7 +784,7 @@
     </div>
     <div class="footer-nav">
       <a href="about.html">About</a>
-      <a href="blog.html">Blog</a>
+      <a href="guides/">Game guides</a>
       <a href="privacy.html" aria-current="page">Privacy &amp; Cookies</a>
       <a href="privacy.html#disclaimer">Disclaimer</a>
       <a href="mailto:KoalaSpiesSydney@outlook.com">Contact</a>

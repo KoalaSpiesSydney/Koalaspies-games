@@ -1,16 +1,31 @@
 <!doctype html>
 <html lang="en" data-theme="ocean">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-355ESVVE6D');
-</script>
   <meta charset="utf-8" />
+<!-- Google: consent defaults, AdSense and Analytics, the same on every Koalaspies page -->
+  <meta name="google-adsense-account" content="ca-pub-7047447363586796">
+  <!-- Consent Mode v2 (same as modernenglish.au): ad and analytics cookies start "denied" for
+       visitors in the EEA, UK and Switzerland until they accept Google's consent message
+       (AdSense › Privacy & messaging). Everyone else starts "granted". -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+  </script>
+  <!-- Google AdSense (same account as modernenglish.au) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7047447363586796"
+          crossorigin="anonymous"></script>
+  <!-- Google Analytics (Koalaspies' own property) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-355ESVVE6D');
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2718%27 fill=%27%2314161c%27/%3E%3Cg fill=%27%23f8fafc%27%3E%3Ccircle cx=%2726%27 cy=%2734%27 r=%2713%27/%3E%3Ccircle cx=%2774%27 cy=%2734%27 r=%2713%27/%3E%3Ccircle cx=%2750%27 cy=%2758%27 r=%2726%27/%3E%3C/g%3E%3Cellipse cx=%2750%27 cy=%2758%27 rx=%278%27 ry=%276%27 fill=%27%2314161c%27/%3E%3C/svg%3E">
   <title>Free Party &amp; Family Games · One Screen, No Sign-Up · Koalaspies</title>
@@ -27,13 +42,9 @@
        (Party games or Family games), change the name, link and
        description, and add it to the ItemList in the structured data below.
 
-       ADSENSE: uncomment the script below and the <ins> in each .ad-slot,
-       and fill in your IDs.
+       ADSENSE: the AdSense and consent code is at the top of <head>, the
+       same as every Koalaspies page. Google places the ads (Auto ads).
        ══════════════════════════════════════════════════════════════════ -->
-  <!--
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX"
-          crossorigin="anonymous"></script>
-  -->
 
   <link rel="canonical" href="https://koalaspies-games.site/party-family-games.html">
 
@@ -66,11 +77,12 @@
         "@type": "ItemList",
         "name": "Free party and family games",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "What Would Miss Congeniality Say?", "url": "https://koalaspies-games.site/misscongeniality/game.html" },
-          { "@type": "ListItem", "position": 2, "name": "Small Talk Noughts & Crosses", "url": "https://koalaspies-games.site/tictactoe/smalltalkspeakinggame.html" },
-          { "@type": "ListItem", "position": 3, "name": "What Matters Most!", "url": "https://koalaspies-games.site/whatmattersmost/criticalthinkingandspeaking.html" },
-          { "@type": "ListItem", "position": 4, "name": "I Beg to Differ", "url": "https://koalaspies-games.site/ibegtodiffer/i-beg-to-differ.html" },
-          { "@type": "ListItem", "position": 5, "name": "Guess the Top 5", "url": "https://koalaspies-games.site/topgame/guessthetop.html" }
+          { "@type": "ListItem", "position": 1, "name": "Miss Congeniality", "url": "https://koalaspies-games.site/misscongeniality/pageant-question-game.html" },
+          { "@type": "ListItem", "position": 2, "name": "Speaking Noughts & Crosses", "url": "https://koalaspies-games.site/tictactoe/speakingnoughtsandcrosses.html" },
+          { "@type": "ListItem", "position": 3, "name": "What Matters Most", "url": "https://koalaspies-games.site/whatmattersmost/whatmattersmost.html" },
+          { "@type": "ListItem", "position": 4, "name": "Spin the Existential Wheel", "url": "https://koalaspies-games.site/spintheexistentialwheel/spintheexistentialwheel.html" },
+          { "@type": "ListItem", "position": 5, "name": "I Beg to Differ", "url": "https://koalaspies-games.site/ibegtodiffer/i-beg-to-differ.html" },
+          { "@type": "ListItem", "position": 6, "name": "Guess the Top 5", "url": "https://koalaspies-games.site/topgame/guessthetop.html" }
         ]
       },
       {
@@ -653,26 +665,6 @@
        Hidden until you paste an AdSense <ins> inside. Once live, the slot
        reserves its height so the page doesn't jump while the ad loads
        (Google scores pages on that jump — "layout shift"). */
-    .ad-slot {
-      max-width: var(--col);
-      margin: 0 auto 48px;
-      text-align: center;
-      min-height: 280px;
-    }
-    .ad-slot:not(:has(ins)) { display: none; }
-    .ad-slot::before {
-      content: "Advertisement";
-      display: block;
-      font-size: .64rem;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-      color: var(--faint);
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-    .ad-slot ins { display: block; }
-    ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
-    @media (min-width: 768px) { .ad-slot { min-height: 120px; } }
 
     /* ===== "NOT ANOTHER JOIN CODE" ===== */
     .compare {
@@ -849,7 +841,7 @@
       body { font-size: 1.12rem; }
     }
     @media print {
-      header::before, .ad-slot, .house-ad, .share, footer { display: none !important; }
+      header::before, .house-ad, .share, footer { display: none !important; }
       body { background: #fff; }
     }
 
@@ -1049,15 +1041,29 @@
     .group-h:first-of-type { margin-top: 14px; }
     .group-h .gi { font-size: 1.2rem; letter-spacing: 0; }
     .games h4.name { margin: 0; font-family: var(--hand); font-weight: 700; line-height: 1.15; color: var(--ink); }
+
+    /* ===== SANDBOX: games we are testing in public =====
+       Add the badge to any new game's kicker while it's being tested, and take it off when the game is ready. */
+    .sandbox-tag {
+      display: inline-flex; align-items: center; gap: 5px; margin-left: 6px; padding: 2px 8px 2px 6px;
+      border-radius: 4px; vertical-align: .08em; white-space: nowrap;
+      font-size: .66rem; letter-spacing: .1em; font-weight: 800; text-transform: uppercase; line-height: 1.5;
+      color: #3d2e00; background: #ffd84a; border: 1.5px solid #e2b400;
+    }
+    .sandbox-tag .sb-ico { flex: none; }
+    .sandbox-note {
+      display: flex; align-items: flex-start; gap: 10px; margin: 0 0 18px; padding: 10px 14px;
+      background: #fff4c2; border: 1.5px solid #ffd84a; border-radius: 8px; color: #3d2e00; font-size: .95rem; line-height: 1.45;
+    }
+    .sandbox-note .sandbox-tag { margin: 1px 0 0; }
+    .sandbox-note a, .room-preview .sandbox-note a { color: #3d2e00 !important; font-weight: 700; text-decoration: underline; }
   </style>
 <style id="ks-sister-css">
   /* Modern English Australia links: a quiet line under the header and one at the bottom.
-     Colours come from the page itself (inherit + opacity) so they suit light and dark pages. */
-  .ks-sister-top { display: table; margin: 8px auto; padding: 3px 14px; border-radius: 999px;
-    font: 500 .78rem/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 0; text-transform: none;
-    text-align: center; color: #2b2f3a; background: rgba(255,255,255,.72);
-    box-shadow: 0 1px 2px rgba(0,0,0,.08); position: relative; z-index: 2; max-width: calc(100% - 32px); }
-  .ks-sister-top a { color: #1d4ed8; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+     Plain text links, coloured to suit each page. */
+  .ks-sister-top { margin: 10px auto 0; padding: 0 16px; text-align: center;
+    font: 500 .85rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--muted, #4d5068); }
+  .ks-sister-top a { color: var(--accent, #1d4ed8); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
   .ks-sister-foot a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
   .ks-sister-top a:hover, .ks-sister-foot a:hover { opacity: 1; text-decoration-thickness: 2px; }
   .ks-sister-foot { display: block; text-align: center; font-size: .85rem; line-height: 1.5;
@@ -1139,12 +1145,14 @@
     <h2 id="games" class="big">The Games</h2>
     <span class="sub">Speaking games for a crowd, and board-game classics for the family. More on the way.</span>
 
+    <p class="sandbox-note"><span class="sandbox-tag"><svg class="sb-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2.5 6.5h8.5l-1.1 7.5H3.6z" fill="currentColor"/><path d="M4 6.5C4 4.3 5.4 2.7 6.75 2.7S9.5 4.3 9.5 6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M13.6 1.5v7.6" stroke="currentColor" stroke-width="1.3"/><path d="M12.4 9h2.4l-.5 3h-1.4z" fill="currentColor"/></svg>Sandbox</span><span>Sandbox games are brand new and we're testing them in public, so they may change. Play them and <a href="mailto:KoalaSpiesSydney@outlook.com?subject=Sandbox%20feedback">tell us what to fix</a>.</span></p>
+
     <h3 class="group-h" id="party"><span class="gi" aria-hidden="true">🎉</span> Party games</h3>
     <ul class="list games">
       <li>
-        <a class="row" href="misscongeniality/game.html">
+        <a class="row" href="misscongeniality/pageant-question-game.html">
           <span class="kicker">Game show · Speaking</span>
-          <h4 class="name">What Would Miss Congeniality Say?</h4>
+          <h4 class="name">Miss Congeniality</h4>
           <span class="play" aria-hidden="true">Play →</span>
           <span class="note">Real questions put to Miss Universe contestants, and they go well beyond world peace.
             The host reads the question, one player answers with all the beauty and grace they can muster,
@@ -1152,21 +1160,30 @@
         </a>
       </li>
       <li>
-        <a class="row" href="tictactoe/smalltalkspeakinggame.html">
-          <span class="kicker">Team game · Speaking</span>
-          <h4 class="name">Small Talk Noughts &amp; Crosses</h4>
+        <a class="row" href="tictactoe/speakingnoughtsandcrosses.html">
+          <span class="kicker">Team game · Speaking <span class="sandbox-tag"><svg class="sb-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2.5 6.5h8.5l-1.1 7.5H3.6z" fill="currentColor"/><path d="M4 6.5C4 4.3 5.4 2.7 6.75 2.7S9.5 4.3 9.5 6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M13.6 1.5v7.6" stroke="currentColor" stroke-width="1.3"/><path d="M12.4 9h2.4l-.5 3h-1.4z" fill="currentColor"/></svg>Sandbox</span></span>
+          <h4 class="name">Speaking Noughts &amp; Crosses</h4>
           <span class="play" aria-hidden="true">Play →</span>
           <span class="note">Two teams, one board. Pick a square, listen to the small-talk question, then keep
             talking until the clock runs out to claim it. Stop early and the square stays open. Four in a row wins.</span>
         </a>
       </li>
       <li>
-        <a class="row" href="whatmattersmost/criticalthinkingandspeaking.html">
-          <span class="kicker">Speaking challenge</span>
-          <h4 class="name">What Matters Most!</h4>
+        <a class="row" href="whatmattersmost/whatmattersmost.html">
+          <span class="kicker">Speaking challenge <span class="sandbox-tag"><svg class="sb-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2.5 6.5h8.5l-1.1 7.5H3.6z" fill="currentColor"/><path d="M4 6.5C4 4.3 5.4 2.7 6.75 2.7S9.5 4.3 9.5 6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M13.6 1.5v7.6" stroke="currentColor" stroke-width="1.3"/><path d="M12.4 9h2.4l-.5 3h-1.4z" fill="currentColor"/></svg>Sandbox</span></span>
+          <h4 class="name">What Matters Most</h4>
           <span class="play" aria-hidden="true">Play →</span>
           <span class="note">A random topic lands on the screen. Could be deep, could be silly. Someone speaks
             from the heart about it, then everyone else jumps in. Great for getting past small talk fast.</span>
+        </a>
+      </li>
+      <li>
+        <a class="row" href="spintheexistentialwheel/spintheexistentialwheel.html">
+          <span class="kicker">Speaking game · 2–4 players <span class="sandbox-tag"><svg class="sb-ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2.5 6.5h8.5l-1.1 7.5H3.6z" fill="currentColor"/><path d="M4 6.5C4 4.3 5.4 2.7 6.75 2.7S9.5 4.3 9.5 6.5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M13.6 1.5v7.6" stroke="currentColor" stroke-width="1.3"/><path d="M12.4 9h2.4l-.5 3h-1.4z" fill="currentColor"/></svg>Sandbox</span></span>
+          <h4 class="name">Spin the Existential Wheel</h4>
+          <span class="play" aria-hidden="true">Play →</span>
+          <span class="note">Spin for a quote from a philosopher, a fashion designer, a film or a Kardashian, and say
+            what it means to you. If the others like your answer, you win a bead. First to 10 beads wins.</span>
         </a>
       </li>
       <li>
@@ -1204,18 +1221,6 @@
     </ul>
   </section>
 
-  <!-- ===== AD SLOT 1 — after the games, never between them ===== -->
-  <div class="ad-slot">
-    <!--
-    <ins class="adsbygoogle"
-         style="display:block"
-         data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
-         data-ad-slot="1111111111"
-         data-ad-format="auto"
-         data-full-width-responsive="true"></ins>
-    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    -->
-  </div>
 
   <!-- ===== HOW TO PLAY ===== -->
   <section class="wide" aria-labelledby="how">
@@ -1242,6 +1247,7 @@
           answers). Keep score on paper, play for the last biscuit, or skip winners altogether. The host decides.</span>
       </li>
     </ol>
+    <p class="lead">Every game has its own <a href="guides/">how-to-play guide</a>, with the scoring explained and ideas for class.</p>
   </section>
 
   <!-- ===== FOR VISITORS FROM QUIZ PLATFORMS ===== -->
@@ -1356,18 +1362,6 @@
     </div>
   </section>
 
-  <!-- ===== AD SLOT 2 — below the questions ===== -->
-  <div class="ad-slot">
-    <!--
-    <ins class="adsbygoogle"
-         style="display:block"
-         data-ad-client="ca-pub-XXXXXXXXXXXXXXXX"
-         data-ad-slot="2222222222"
-         data-ad-format="auto"
-         data-full-width-responsive="true"></ins>
-    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    -->
-  </div>
 
   <div class="duo-sections">
   <!-- ===== SHARE ===== -->
@@ -1439,6 +1433,8 @@
       <a href="brain-revision-games.html">Brain &amp; Revision</a>
     </div>
     <div class="footer-nav">
+      <a href="about.html">About</a>
+      <a href="guides/">Game guides</a>
       <a href="privacy.html">Privacy &amp; Cookies</a>
       <a href="privacy.html#disclaimer">Disclaimer</a>
       <a href="mailto:KoalaSpiesSydney@outlook.com">Contact</a>

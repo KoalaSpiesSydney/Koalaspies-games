@@ -1,16 +1,29 @@
 <!doctype html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-355ESVVE6D');
-</script>
 <meta charset="utf-8">
+<!-- Google: consent defaults, AdSense and Analytics, the same on every Koalaspies page -->
+  <meta name="google-adsense-account" content="ca-pub-7047447363586796">
+  <!-- Consent Mode v2 (same as modernenglish.au): ad and analytics cookies start "denied" for
+       visitors in the EEA, UK and Switzerland until they accept Google's consent message
+       (AdSense › Privacy & messaging). Everyone else starts "granted". -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+  </script>
+  <!-- Google AdSense (same account as modernenglish.au) -->
+  <!-- Google Analytics (Koalaspies' own property) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-355ESVVE6D');
+  </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page Not Found · Koalaspies</title>
 <meta name="description" content="That page has moved or doesn't exist. Pick a free party, family, brain or revision game from Koalaspies instead.">
@@ -52,23 +65,22 @@
     go = chem.indexOf(name) > -1 ? "/chemistrytablechallenge/" + name + ".html" : "/chemistrytablechallenge/k12game.html";
   }
   else if(/^\/(?:chemistry\/table|k12|chemistry)\/?$/.test(p)) go = "/chemistrytablechallenge/k12game.html";
-  else if(/^\/game\/(?:smalltalk|smalltalkxo|smalltalktictactoe)(?:\.html)?$/.test(p)) go = "/tictactoe/smalltalkspeakinggame.html";
-  else if(/^\/game(?:\/|\/index\.html|\/mis+[a-z_0-9]*\.html)?$/.test(p)) go = "/misscongeniality/game.html";
+  else if(/^\/game\/(?:smalltalk|smalltalkxo|smalltalktictactoe)(?:\.html)?$/.test(p)) go = "/tictactoe/speakingnoughtsandcrosses.html";
+  else if(/^\/game(?:\/|\/index\.html|\/mis+[a-z_0-9]*\.html)?$/.test(p)) go = "/misscongeniality/pageant-question-game.html";
   else if(/^\/matchinggame\/mandela/.test(p)) go = "/whatmattersmost/mandela-lesson_1.html";
   else if(/^\/matchinggame\/guessthetop/.test(p)) go = "/topgame/guessthetop.html";
-  else if(/^\/matchinggame(\/|$)/.test(p) || p === "/whatmattersmost.html") go = "/whatmattersmost/criticalthinkingandspeaking.html";
+  else if(/^\/matchinggame(\/|$)/.test(p) || p === "/whatmattersmost.html") go = "/whatmattersmost/whatmattersmost.html";
   else if(/^\/chemistrytablechallenge\/?$/.test(p)) go = "/chemistrytablechallenge/k12game.html";
+  else if(/^\/(?:itsexistential|spintheexistentialwheel)(?:\/|\/[a-z0-9\-_]*\.html)?$/.test(p.toLowerCase())) go = "/spintheexistentialwheel/spintheexistentialwheel.html";
   if(go && go.toLowerCase() !== p) location.replace(go + location.hash);
 })();
 </script>
 <style id="ks-sister-css">
   /* Modern English Australia links: a quiet line under the header and one at the bottom.
-     Colours come from the page itself (inherit + opacity) so they suit light and dark pages. */
-  .ks-sister-top { display: table; margin: 8px auto; padding: 3px 14px; border-radius: 999px;
-    font: 500 .78rem/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 0; text-transform: none;
-    text-align: center; color: #2b2f3a; background: rgba(255,255,255,.72);
-    box-shadow: 0 1px 2px rgba(0,0,0,.08); position: relative; z-index: 2; max-width: calc(100% - 32px); }
-  .ks-sister-top a { color: #1d4ed8; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+     Plain text links, coloured to suit each page. */
+  .ks-sister-top { margin: 10px auto 0; padding: 0 16px; text-align: center;
+    font: 500 .85rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--muted, #4d5068); }
+  .ks-sister-top a { color: var(--accent, #1d4ed8); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
   .ks-sister-foot a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
   .ks-sister-top a:hover, .ks-sister-foot a:hover { opacity: 1; text-decoration-thickness: 2px; }
   .ks-sister-foot { display: block; text-align: center; font-size: .85rem; line-height: 1.5;
