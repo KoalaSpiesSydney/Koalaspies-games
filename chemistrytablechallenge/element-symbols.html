@@ -1,16 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-355ESVVE6D');
-</script>
 <meta charset="UTF-8" />
+<!-- Google: consent defaults, AdSense and Analytics, the same on every Koalaspies page -->
+  <meta name="google-adsense-account" content="ca-pub-7047447363586796">
+  <!-- Consent Mode v2 (same as modernenglish.au): ad and analytics cookies start "denied" for
+       visitors in the EEA, UK and Switzerland until they accept Google's consent message
+       (AdSense › Privacy & messaging). Everyone else starts "granted". -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+  </script>
+  <!-- Google AdSense (same account as modernenglish.au) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7047447363586796"
+          crossorigin="anonymous"></script>
+  <!-- Google Analytics (Koalaspies' own property) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-355ESVVE6D');
+  </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2718%27 fill=%27%2314161c%27/%3E%3Cg fill=%27%23f8fafc%27%3E%3Ccircle cx=%2726%27 cy=%2734%27 r=%2713%27/%3E%3Ccircle cx=%2774%27 cy=%2734%27 r=%2713%27/%3E%3Ccircle cx=%2750%27 cy=%2758%27 r=%2726%27/%3E%3C/g%3E%3Cellipse cx=%2750%27 cy=%2758%27 rx=%278%27 ry=%276%27 fill=%27%2314161c%27/%3E%3C/svg%3E">
 <title>Element Symbols – Periodic Table Matching Game | Koalaspies</title>
@@ -363,6 +378,69 @@ footer .back:hover { color:var(--accent-dark); text-decoration:underline; }
   .card { height:calc((var(--gw) - 24px) / 4); }
 }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "applicationCategory": "EducationalApplication",
+   "genre": "Chemistry revision game",
+   "operatingSystem": "Any (runs in a web browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "AUD"
+   },
+   "name": "Element Symbols · Periodic Table Matching Game",
+   "url": "https://koalaspies-games.site/chemistrytablechallenge/element-symbols.html",
+   "description": "Match each chemical symbol to its element name. A free periodic table memory game: six new elements every round until you have covered all 118.",
+   "inLanguage": "en-AU",
+   "isAccessibleForFree": true,
+   "image": "https://koalaspies-games.site/share-revision.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Justine Leigh Kelly",
+    "url": "https://koalaspies-games.site/about.html"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Koalaspies",
+    "url": "https://koalaspies-games.site/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Koalaspies",
+     "item": "https://koalaspies-games.site/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Brain & Revision Games",
+     "item": "https://koalaspies-games.site/brain-revision-games.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Chemistry: The Periodic Table",
+     "item": "https://koalaspies-games.site/chemistrytablechallenge/k12game.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Element Symbols · Periodic Table Matching Game",
+     "item": "https://koalaspies-games.site/chemistrytablechallenge/element-symbols.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 
 <body>
@@ -390,13 +468,14 @@ footer .back:hover { color:var(--accent-dark); text-decoration:underline; }
   <p>A free periodic table game for learning the chemical symbols. Players choose a symbol, such as Na, Fe or W, then turn over cards to find the element it stands for: sodium, iron or tungsten.</p>
   <p>It covers all 118 elements, six at a time, so a class can play a round or two or work through the whole table. Each round takes a few minutes. Play it on one shared screen as a class starter, or let students scan the QR code and play on their phones.</p>
   <nav aria-label="More games">
-    <a href="/k12-revision-games.html">K-12 &amp; revision games</a>
+    <a href="/brain-revision-games.html">Brain &amp; revision games</a>
     <a href="/">All Koalaspies games</a>
   </nav>
 </section>
 
 <footer>
   <a class="back" href="k12game.html">&larr; More chemistry games</a>
+  <a href="../privacy.html">Privacy &amp; Cookies</a>
   <span>© 2026 Justine Leigh Kelly</span>
 </footer>
 

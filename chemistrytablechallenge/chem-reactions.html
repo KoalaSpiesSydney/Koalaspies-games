@@ -1,16 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-355ESVVE6D');
-</script>
 <meta charset="UTF-8" />
+<!-- Google: consent defaults, AdSense and Analytics, the same on every Koalaspies page -->
+  <meta name="google-adsense-account" content="ca-pub-7047447363586796">
+  <!-- Consent Mode v2 (same as modernenglish.au): ad and analytics cookies start "denied" for
+       visitors in the EEA, UK and Switzerland until they accept Google's consent message
+       (AdSense › Privacy & messaging). Everyone else starts "granted". -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+  </script>
+  <!-- Google AdSense (same account as modernenglish.au) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7047447363586796"
+          crossorigin="anonymous"></script>
+  <!-- Google Analytics (Koalaspies' own property) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-355ESVVE6D');
+  </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2718%27 fill=%27%2314161c%27/%3E%3Cg fill=%27%23f8fafc%27%3E%3Ccircle cx=%2726%27 cy=%2734%27 r=%2713%27/%3E%3Ccircle cx=%2774%27 cy=%2734%27 r=%2713%27/%3E%3Ccircle cx=%2750%27 cy=%2758%27 r=%2726%27/%3E%3C/g%3E%3Cellipse cx=%2750%27 cy=%2758%27 rx=%278%27 ry=%276%27 fill=%27%2314161c%27/%3E%3C/svg%3E">
 <title>Chemical Reactions &amp; Word Equations Matching Game | Koalaspies</title>
@@ -402,6 +417,69 @@ footer .back:hover { color:var(--accent-dark); text-decoration:underline; }
   }
 }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "applicationCategory": "EducationalApplication",
+   "genre": "Chemistry revision game",
+   "operatingSystem": "Any (runs in a web browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "AUD"
+   },
+   "name": "Chemical Reactions & Word Equations Matching Game",
+   "url": "https://koalaspies-games.site/chemistrytablechallenge/chem-reactions.html",
+   "description": "Free word equations game: read the reactants and pick the products. 24 classroom reactions, from rusting and neutralisation to photosynthesis.",
+   "inLanguage": "en-AU",
+   "isAccessibleForFree": true,
+   "image": "https://koalaspies-games.site/share-revision.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Justine Leigh Kelly",
+    "url": "https://koalaspies-games.site/about.html"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Koalaspies",
+    "url": "https://koalaspies-games.site/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Koalaspies",
+     "item": "https://koalaspies-games.site/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Brain & Revision Games",
+     "item": "https://koalaspies-games.site/brain-revision-games.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Chemistry: The Periodic Table",
+     "item": "https://koalaspies-games.site/chemistrytablechallenge/k12game.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Chemical Reactions & Word Equations Matching Game",
+     "item": "https://koalaspies-games.site/chemistrytablechallenge/chem-reactions.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 
 <body>
@@ -436,14 +514,15 @@ footer .back:hover { color:var(--accent-dark); text-decoration:underline; }
   <p>A free chemistry revision game for practising word equations. Each clue card gives the reactants, for example “iron + oxygen” or “hydrochloric acid + sodium hydroxide”, and players choose the products: rust, or salt and water.</p>
   <p>It covers 24 reactions a class is likely to meet, including combustion, neutralisation, metals with acids, respiration, photosynthesis and the Haber process. Each round deals six and takes a few minutes. Play it on one shared screen as a class starter, or let students scan the QR code and play on their phones.</p>
   <nav aria-label="More games">
-    <a href="/k12-revision-games.html">K-12 &amp; revision games</a>
+    <a href="/brain-revision-games.html">Brain &amp; revision games</a>
     <a href="/">All Koalaspies games</a>
   </nav>
 </section>
 
 <footer>
   <a class="back" href="k12game.html">&larr; More chemistry games</a>
-  <span>© 2025 KoalaSpiesSydney. All rights reserved.</span>
+  <a href="../privacy.html">Privacy &amp; Cookies</a>
+  <span>© 2026 Justine Leigh Kelly</span>
 </footer>
 
 <div class="qr-overlay" id="qrOverlay">
