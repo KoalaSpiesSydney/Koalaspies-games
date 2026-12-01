@@ -1,11 +1,32 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-<!-- Google tag (gtag.js), same as the other Koalaspies games -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
-<script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-355ESVVE6D');</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!-- Google: consent defaults, AdSense and Analytics, the same on every Koalaspies page -->
+  <meta name="google-adsense-account" content="ca-pub-7047447363586796">
+  <!-- Consent Mode v2 (same as modernenglish.au): ad and analytics cookies start "denied" for
+       visitors in the EEA, UK and Switzerland until they accept Google's consent message
+       (AdSense › Privacy & messaging). Everyone else starts "granted". -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+  </script>
+  <!-- Google AdSense (same account as modernenglish.au) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7047447363586796"
+          crossorigin="anonymous"></script>
+  <!-- Google Analytics (Koalaspies' own property) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-355ESVVE6D');
+  </script>
 <title>I Beg to Differ · Polite Disagreement Game · Koalaspies</title>
 <meta name="description" content="Whatever the card says, you must politely disagree. A free speaking game for 2 to 4 players that builds critical thinking, tact and empathy. No sign-up.">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -28,6 +49,72 @@
 <meta property="og:locale" content="en_AU">
 <meta property="og:locale:alternate" content="es_LA">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "I Beg to Differ",
+   "alternateName": "Permítame discrepar",
+   "url": "https://koalaspies-games.site/ibegtodiffer/i-beg-to-differ.html",
+   "description": "A free speaking game for 2 to 4 players or teams: whatever the card says, you must politely disagree. Builds critical thinking, tact and empathy.",
+   "applicationCategory": "GameApplication",
+   "genre": "Party game",
+   "operatingSystem": "Any (runs in a web browser)",
+   "inLanguage": [
+    "en",
+    "es"
+   ],
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "AUD"
+   },
+   "image": "https://koalaspies-games.site/share-ibegtodiffer.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Justine Leigh Kelly",
+    "url": "https://koalaspies-games.site/about.html"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Koalaspies",
+    "url": "https://koalaspies-games.site/"
+   },
+   "subjectOf": {
+    "@type": "Article",
+    "name": "How to Play I Beg to Differ",
+    "url": "https://koalaspies-games.site/guides/i-beg-to-differ.html"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Koalaspies",
+     "item": "https://koalaspies-games.site/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Party & Family Games",
+     "item": "https://koalaspies-games.site/party-family-games.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "I Beg to Differ",
+     "item": "https://koalaspies-games.site/ibegtodiffer/i-beg-to-differ.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
 <style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Limelight&family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap">
 <style>
@@ -113,6 +200,7 @@ strong,b{font-weight:700}
 .setup-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
 .rules{display:flex;flex-direction:column;gap:12px}
 .rules p{max-width:62ch}
+.rules a{color:var(--gold-hi);text-underline-offset:3px}
 .instruction{font-style:italic;font-size:1.45rem;line-height:1.25;color:var(--gold-hi);border-left:1px solid var(--gold);padding-left:16px}
 .grandma{background:var(--ivory);color:var(--ink);border-radius:2px;padding:18px 20px;box-shadow:inset 0 0 0 5px var(--ivory), inset 0 0 0 6px var(--gold)}
 .grandma .eyebrow{color:var(--claret)}
@@ -296,7 +384,7 @@ footer{width:100%;text-align:center;background:transparent;color:var(--muted);fo
 <video id="winVideo" muted loop playsinline preload="auto" hidden></video>
 <canvas id="fizz" hidden></canvas>
 <!-- The game's music: loops from "Start the game" to the final scores (see musicSync) -->
-<audio id="song" preload="auto" loop src="babyface.mp3"></audio>
+<audio id="song" preload="none" loop src="babyface.mp3"></audio>
 <div class="wrap" id="app">
 
   <div class="topbar" role="banner">
@@ -336,6 +424,7 @@ footer{width:100%;text-align:center;background:transparent;color:var(--muted);fo
       </ul>
       <p class="muted" data-i18n="rules.fair">Your opposition fills out your scorecard. They must be fair and consistent, because their own turn to be scored is coming. A turn never scores below zero.</p>
       <p data-i18n-html="rules.cards"><strong>Everyone gets the same number of turns.</strong> 12 cards are dealt for 2 or 4 players and 9 for 3. When all the cards have been played the game is over, and the highest score wins.</p>
+      <p data-i18n-html="rules.guide">New to the game? Read the <a href="../guides/i-beg-to-differ.html">full guide</a>, with polite phrases to teach and ideas for class.</p>
     </div>
 
     <div class="form">
@@ -479,12 +568,14 @@ footer{width:100%;text-align:center;background:transparent;color:var(--muted);fo
     <div class="share-msg" id="shareMsg" aria-live="polite"></div>
     <nav class="foot-nav">
       <a href="https://koalaspies-games.site/" data-i18n="nav.all">All games</a>
-      <a href="https://koalaspies-games.site/party-games.html" data-i18n="nav.party">Party games</a>
+      <a href="https://koalaspies-games.site/party-family-games.html" data-i18n="nav.party">Party &amp; family games</a>
+      <a href="https://koalaspies-games.site/guides/i-beg-to-differ.html" data-i18n="nav.guide">How to play guide</a>
       <a href="https://koalaspies-games.site/privacy.html" data-i18n="nav.privacy">Privacy &amp; Cookies</a>
       <a href="mailto:KoalaSpiesSydney@outlook.com" data-i18n="nav.contact">Contact</a>
     </nav>
     <p class="foot-note" data-i18n-html="foot.ads">Koalaspies is free and supported by advertising. Ads may be served by Google and its
       partners, who use cookies. See <a href="https://koalaspies-games.site/privacy.html">Privacy &amp; Cookies</a> for details.</p>
+    <p class="foot-note" data-i18n="foot.music">Music: “Baby Face” by Harry Akst and Benny Davis (1926), recorded by Jan Garber and His Orchestra with Benny Davis, vocal (Victor 20105, 1926). Digitised by The78Prof.</p>
     <p class="foot-note" data-i18n="foot.kids">Games are for education and entertainment. Young players should use the site with a parent, carer or teacher.</p>
     <div data-i18n="foot.copy">© 2026 Justine Leigh Kelly. All rights reserved.</div>
   </footer>
@@ -671,6 +762,7 @@ en: {
   "pts.tan":"up to 5 off for going on a tangent and speaking off topic (0 to 5)",
   "rules.fair":"Your opposition fills out your scorecard. They must be fair and consistent, because their own turn to be scored is coming. A turn never scores below zero.",
   "rules.cards":"<strong>Everyone gets the same number of turns.</strong> 12 cards are dealt for 2 or 4 players and 9 for 3. When all the cards have been played the game is over, and the highest score wins.",
+  "rules.guide":"New to the game? Read the <a href=\"../guides/i-beg-to-differ.html\">full guide</a>, with polite phrases to teach and ideas for class.",
   "rules.close":"Back to the table",
   "guests":"The guests", "count.label":"How many players or teams",
   "name0":"Player or team one", "name1":"Player or team two", "name2":"Player or team three", "name3":"Player or team four",
@@ -714,8 +806,9 @@ en: {
   "share.text":"Whatever the card says, you must politely disagree.",
   "share.ok":"Link copied. Open {app} and paste it into your post, story or bio.",
   "share.manual":"Copy this link and paste it into {app}: {url}",
-  "nav.all":"All games", "nav.party":"Party games", "nav.privacy":"Privacy & Cookies", "nav.contact":"Contact",
+  "nav.all":"All games", "nav.party":"Party & family games", "nav.guide":"How to play guide", "nav.privacy":"Privacy & Cookies", "nav.contact":"Contact",
   "foot.ads":"Koalaspies is free and supported by advertising. Ads may be served by Google and its partners, who use cookies. See <a href=\"https://koalaspies-games.site/privacy.html\">Privacy &amp; Cookies</a> for details.",
+  "foot.music":"Music: “Baby Face” by Harry Akst and Benny Davis (1926), recorded by Jan Garber and His Orchestra with Benny Davis, vocal (Victor 20105, 1926). Digitised by The78Prof.",
   "foot.kids":"Games are for education and entertainment. Young players should use the site with a parent, carer or teacher.",
   "foot.copy":"© 2026 Justine Leigh Kelly. All rights reserved.",
   "speak.believe":"I believe, {text}.",
@@ -746,6 +839,7 @@ es: {
   "pts.tan":"hasta 5 puntos menos por irse por las ramas y salirse del tema (de 0 a 5)",
   "rules.fair":"Su oponente llena su hoja de puntaje. Debe ser justo y coherente, porque pronto será su turno de recibir puntaje. Un turno nunca baja de cero.",
   "rules.cards":"<strong>Todos tienen la misma cantidad de turnos.</strong> Se reparten 12 tarjetas para 2 o 4 jugadores y 9 para 3. Cuando se han jugado todas, el juego termina y gana el puntaje más alto.",
+  "rules.guide":"¿Es su primera vez? Lea la <a href=\"../guides/i-beg-to-differ.html\">guía completa</a> (en inglés), con frases corteses e ideas para la clase.",
   "rules.close":"Volver a la mesa",
   "guests":"Los invitados", "count.label":"Cuántos jugadores o equipos",
   "name0":"Jugador o equipo uno", "name1":"Jugador o equipo dos", "name2":"Jugador o equipo tres", "name3":"Jugador o equipo cuatro",
@@ -789,8 +883,9 @@ es: {
   "share.text":"Diga lo que diga la tarjeta, usted debe discrepar con cortesía.",
   "share.ok":"Enlace copiado. Abra {app} y péguelo en su publicación, historia o biografía.",
   "share.manual":"Copie este enlace y péguelo en {app}: {url}",
-  "nav.all":"Todos los juegos", "nav.party":"Juegos para fiestas", "nav.privacy":"Privacidad y cookies", "nav.contact":"Contacto",
+  "nav.all":"Todos los juegos", "nav.party":"Juegos para fiestas y en familia", "nav.guide":"Guía para jugar (en inglés)", "nav.privacy":"Privacidad y cookies", "nav.contact":"Contacto",
   "foot.ads":"Koalaspies es gratis y se mantiene con publicidad. Google y sus socios pueden mostrar anuncios y usan cookies. Consulte <a href=\"https://koalaspies-games.site/privacy.html\">Privacidad y cookies</a> para más detalles (en inglés).",
+  "foot.music":"Música: “Baby Face”, de Harry Akst y Benny Davis (1926), grabada por Jan Garber y su orquesta, con Benny Davis en la voz (Victor 20105, 1926). Digitalizada por The78Prof.",
   "foot.kids":"Los juegos son para educación y entretenimiento. Los jugadores jóvenes deben usar el sitio con su madre, padre, tutor o maestro.",
   "foot.copy":"© 2026 Justine Leigh Kelly. Todos los derechos reservados.",
   "speak.believe":"Creo que {text}.",
@@ -1257,6 +1352,7 @@ $("startBtn").addEventListener("click", () => {
   state.names = defaultNames().slice(0, players).map((d,i) => $("name"+i).value.trim() || d);
   state.useTimer = $("useTimer").checked; state.voice = true;
   try{ $("song").currentTime = 0; }catch(e){}      // the music starts from the top with each new game
+  loadMedia();
   newGame();
 });
 $("langBtn").addEventListener("click", () => setLang(lang === "es" ? "en" : "es"));
@@ -1309,12 +1405,15 @@ $("bgVideo").addEventListener("loadeddata", () => {
   hasVideo = true;
   if(["board","turn","card"].includes(state.screen)){ const v = $("bgVideo"); v.hidden = false; try{ v.play().catch(() => {}); }catch(e){} }
 });
-$("bgVideo").src = "begtodiffer.mp4";
 $("winVideo").addEventListener("loadeddata", () => {
   hasWin = true;
   if(state.screen === "final"){ const w = $("winVideo"); w.hidden = false; try{ w.play().catch(() => {}); }catch(e){} }
 });
-$("winVideo").src = "champagne.mp4";
+// The background and winning videos (about 5 MB) load only once a game starts, so the page itself opens fast.
+function loadMedia(){
+  if(!$("bgVideo").getAttribute("src")) $("bgVideo").src = "begtodiffer.mp4";
+  if(!$("winVideo").getAttribute("src")) $("winVideo").src = "champagne.mp4";
+}
 $("againBtn").addEventListener("click", () => { try{ $("song").currentTime = 0; }catch(e){} newGame(); });
 $("toSetupBtn").addEventListener("click", () => show("setup"));
 
@@ -1379,6 +1478,7 @@ function start(data){
   renderEditor(); syncCount();
   if(data && data.screen && data.screen !== "setup" && Array.isArray(data.board)){
     state = Object.assign(state, data);
+    loadMedia();
     $("count").value = state.names.length; state.names.forEach((n,i) => { $("name"+i).value = n; });
     while(state.scores.length < state.names.length) state.scores.push(0); $("useTimer").checked = state.useTimer;
     if(state.screen === "final") renderFinal();
