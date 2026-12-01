@@ -65,13 +65,14 @@
     go = chem.indexOf(name) > -1 ? "/chemistrytablechallenge/" + name + ".html" : "/chemistrytablechallenge/k12game.html";
   }
   else if(/^\/(?:chemistry\/table|k12|chemistry)\/?$/.test(p)) go = "/chemistrytablechallenge/k12game.html";
-  else if(/^\/game\/(?:smalltalk|smalltalkxo|smalltalktictactoe)(?:\.html)?$/.test(p)) go = "/tictactoe/speakingnoughtsandcrosses.html";
+  else if(/^\/game\/(?:smalltalk|smalltalkxo|smalltalktictactoe)(?:\.html)?$/.test(p)) go = "/speakingnoughtsandcrosses/speakingnoughtsandcrosses.html";
   else if(/^\/game(?:\/|\/index\.html|\/mis+[a-z_0-9]*\.html)?$/.test(p)) go = "/misscongeniality/pageant-question-game.html";
   else if(/^\/matchinggame\/mandela/.test(p)) go = "/whatmattersmost/mandela-lesson_1.html";
   else if(/^\/matchinggame\/guessthetop/.test(p)) go = "/topgame/guessthetop.html";
   else if(/^\/matchinggame(\/|$)/.test(p) || p === "/whatmattersmost.html") go = "/whatmattersmost/whatmattersmost.html";
   else if(/^\/chemistrytablechallenge\/?$/.test(p)) go = "/chemistrytablechallenge/k12game.html";
-  else if(/^\/(?:itsexistential|spintheexistentialwheel)(?:\/|\/[a-z0-9\-_]*\.html)?$/.test(p.toLowerCase())) go = "/spintheexistentialwheel/spintheexistentialwheel.html";
+  else if(/^\/(?:itsexistential|spintheexistentialwheel|existentialwheelgame)(?:\/|\/[a-z0-9\-_]*\.html)?$/.test(p.toLowerCase())) go = "/existentialwheelgame/existentialwheelgame.html";
+  else if(/^\/(?:tictactoe|speakingnoughtsandcrosses)(?:\/|\/[a-z0-9\-_]*\.html)?$/.test(p.toLowerCase())) go = "/speakingnoughtsandcrosses/speakingnoughtsandcrosses.html";
   if(go && go.toLowerCase() !== p) location.replace(go + location.hash);
 })();
 </script>
