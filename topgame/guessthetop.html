@@ -1,17 +1,32 @@
 <!doctype html>
 <html lang="en-AU">
 <head>
-     <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-355ESVVE6D');
-</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Google: consent defaults, AdSense and Analytics, the same on every Koalaspies page -->
+  <meta name="google-adsense-account" content="ca-pub-7047447363586796">
+  <!-- Consent Mode v2 (same as modernenglish.au): ad and analytics cookies start "denied" for
+       visitors in the EEA, UK and Switzerland until they accept Google's consent message
+       (AdSense › Privacy & messaging). Everyone else starts "granted". -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+  </script>
+  <!-- Google AdSense (same account as modernenglish.au) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7047447363586796"
+          crossorigin="anonymous"></script>
+  <!-- Google Analytics (Koalaspies' own property) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-355ESVVE6D');
+  </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2718%27 fill=%27%2314161c%27/%3E%3Cg fill=%27%23f8fafc%27%3E%3Ccircle cx=%2726%27 cy=%2734%27 r=%2713%27/%3E%3Ccircle cx=%2774%27 cy=%2734%27 r=%2713%27/%3E%3Ccircle cx=%2750%27 cy=%2758%27 r=%2726%27/%3E%3C/g%3E%3Cellipse cx=%2750%27 cy=%2758%27 rx=%278%27 ry=%276%27 fill=%27%2314161c%27/%3E%3C/svg%3E">
 <title>Guess the Top 5 · Free Team Guessing Game for Classrooms &amp; Parties · Koalaspies</title>
 <meta name="description" content="A free team guessing game for classrooms, parties and family game night: guess the top 5 answers on one shared screen. No sign-up.">
@@ -48,7 +63,13 @@
       },
       "author": {
         "@type": "Person",
-        "name": "Justine Kelly"
+        "name": "Justine Leigh Kelly",
+        "url": "https://koalaspies-games.site/about.html"
+      },
+      "subjectOf": {
+        "@type": "Article",
+        "name": "Guess the Top 5 Host Guide",
+        "url": "https://koalaspies-games.site/guides/guess-the-top-5.html"
       },
       "publisher": {
         "@type": "Organization",
@@ -68,8 +89,8 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Party Games",
-          "item": "https://koalaspies-games.site/party-games.html"
+          "name": "Party & Family Games",
+          "item": "https://koalaspies-games.site/party-family-games.html"
         },
         {
           "@type": "ListItem",
@@ -150,7 +171,7 @@ body.in-game .log:empty{display:none}
 .veil{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.35),rgba(255,255,255,.45) 45%,rgba(255,255,255,.55))}
 .wrap{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding-inline:16px;padding-block:18px 56px}
 header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}
-.logo{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);display:flex;align-items:center;gap:10px}
+.logo{text-decoration:none;font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);display:flex;align-items:center;gap:10px}
 .eye{width:34px;height:34px;flex:none}
 .hdr-right{display:flex;gap:8px;align-items:center}
 .pill{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;border-radius:99px;background:rgba(255,255,255,.8);border:1px solid var(--mist);color:var(--muted)}
@@ -390,13 +411,18 @@ body:has(#timer){padding-bottom:96px}   /* keeps the bottom of the board clear o
 .about a{color:var(--blue);font-weight:700}
 .about .more{margin-top:20px;padding-top:14px;border-top:1px solid var(--mist);font-size:15px}
 body.playing .about{display:none}
+/* ===== SITE FOOTER ===== */
+.site-foot{position:relative;z-index:1;max-width:760px;margin:28px auto 0;text-align:center;font-size:13px;line-height:1.6;color:var(--navy)}
+.site-foot p{margin:4px 0}
+.site-foot a{color:var(--blue);font-weight:700;text-underline-offset:3px}
+.site-foot .foot-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;margin-bottom:8px}
+.site-foot .foot-nav a{display:inline-block;padding:4px 2px}
 .steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;counter-reset:s}
 .steps li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;counter-increment:s}
 .steps li::before{content:counter(s,upper-roman);font-family:var(--display);font-weight:700;color:var(--azure);font-size:17px;text-align:center;border:1.5px solid var(--sky);border-radius:50%;width:34px;height:34px;display:flex;align-items:center;justify-content:center;font-size:13px}
 .steps b{color:var(--navy)}
 .readrow{display:flex;gap:10px;align-items:center}
 .readrow input{text-transform:uppercase;letter-spacing:.3em;text-align:center;font-family:var(--display);font-weight:700;font-size:20px}
-.fmtable th,.fmtable td{padding:8px 10px;border-bottom:1px solid var(--mist);vertical-align:top}
 </style>
 <style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
 <style>
@@ -457,9 +483,9 @@ html.lite .bigx{text-shadow:none}
 <div class="veil" aria-hidden="true"></div>
 <div class="wrap">
   <header class="top">
-    <div class="logo">
-      TOP 5
-    </div>
+    <a class="logo" href="../index.html" aria-label="Guess the Top 5, part of Koalaspies: all games">
+      Guess the Top 5
+    </a>
     <div class="hdr-right"><button class="btn-ghost btn-small" id="sfxBtn" aria-pressed="true">Sound on</button><button class="btn-ghost btn-small" id="voiceBtn" aria-pressed="true">Voice on</button><button class="btn-ghost btn-small" id="settingsBtn" hidden>Teams &amp; topics</button><span id="modePill" class="pill" hidden></span></div>
   </header>
   <main id="app"></main>
@@ -477,7 +503,6 @@ html.lite .bigx{text-shadow:none}
       <li>The answers are hidden on the board. For &ldquo;the most&rdquo; questions it is a ranked top 5 and higher answers score more points. For &ldquo;name 5&rdquo; questions, any 5 correct answers count.</li>
       <li>The team that chose guesses first and keeps going while they are right. Every round has a 2-minute timer.</li>
       <li>A wrong guess is a strike. The first team to shout &ldquo;We&rsquo;ll take it!&rdquo; takes over. Two strikes and you are out for that round.</li>
-      <li>In Fast Money, the leading team writes five quick questions, and two players from the other team race the clock for double points.</li>
       <li>Each team has one appeal per game: play the yellow card to dispute an answer and check it online. Win the appeal and you keep it; lose and it&rsquo;s gone.</li>
       <li>Otherwise, no phones and no asking AI during the game. The team with the most points wins.</li>
     </ol>
@@ -507,8 +532,22 @@ html.lite .bigx{text-shadow:none}
       <dd>Yes. Share your screen on Zoom or Teams and let the teams call out their answers.</dd>
     </dl>
 
-    <p class="more">More free games from Koalaspies: <a href="../party-games.html">Party games</a> · <a href="../family-games.html">Family games</a> · <a href="../brain-games.html">Brain games</a> · <a href="../">Koalaspies home</a></p>
+    <p>Running the game for a class or a party? The <a href="../guides/guess-the-top-5.html">Guess the Top 5 host guide</a> has tips for hosting, useful phrases for English classes and ideas for playing online.</p>
+    <p class="more">More free games from Koalaspies: <a href="../party-family-games.html">Party &amp; family games</a> · <a href="../brain-revision-games.html">Brain &amp; revision games</a> · <a href="../index.html">Koalaspies home</a></p>
   </section>
+
+  <footer class="site-foot">
+    <nav class="foot-nav" aria-label="Koalaspies">
+      <a href="../index.html">Koalaspies home</a>
+      <a href="../party-family-games.html">Party &amp; family games</a>
+      <a href="../guides/guess-the-top-5.html">How to play guide</a>
+      <a href="../privacy.html">Privacy &amp; Cookies</a>
+      <a href="mailto:KoalaSpiesSydney@outlook.com">Contact</a>
+    </nav>
+    <p>Koalaspies is free and supported by advertising. Ads may be served by Google and its partners, who use cookies. See <a href="../privacy.html">Privacy &amp; Cookies</a> for details.</p>
+    <p>Original music by Justine Leigh Kelly (JLK).</p>
+    <p>&copy; 2026 Justine Leigh Kelly. All rights reserved.</p>
+  </footer>
 </div>
 <div class="xover" id="xover" aria-hidden="true"></div>
 
@@ -844,6 +883,7 @@ function freshState(){
     control:0, strikes:[], claimed:[], log:[], lastResult:null, roundPts:[]};
 }
 if(state.phase==="intro") state.phase="rules";
+if(/^fm/.test(state.phase)) state.phase="final";
 state.bank=(state.bank||[]).map(asItem);
 if(["intro","rules","setup"].includes(state.phase)){ DEFAULT_QS.forEach(q=>{ if(!state.bank.some(b=>b.text===q.text)) state.bank.push({...q}); }); }
 {const OLD={Kookaburras:"Pluckenbergs",Wombats:"Bez-offs",Galahs:"Muskonites"}; (state.teams||[]).forEach(t=>{if(OLD[t.name]) t.name=OLD[t.name];});}
@@ -1015,7 +1055,7 @@ function render(){
   modePill();
   document.body.classList.toggle("playing", !["intro","rules"].includes(state.phase));
   document.getElementById("settingsBtn").hidden=true;
-  ({intro:renderIntro,fmWrite:renderFmWrite,fmConsult:renderFmConsult,fmPlay:renderFmPlay,fmReveal:renderFmReveal,rules:renderRules,setup:renderSetup,choose:renderChoose,consult:renderConsult,play:renderPlay,roundEnd:renderRoundEnd,final:renderFinal})[state.phase]();
+  ({intro:renderIntro,rules:renderRules,setup:renderSetup,choose:renderChoose,consult:renderConsult,play:renderPlay,roundEnd:renderRoundEnd,final:renderFinal})[state.phase]();
 }
 
 function startGame(){
@@ -1299,7 +1339,6 @@ function renderRules(){
       <li><span>The answers are hidden on a board. For <b>“the most”</b> questions it’s a ranked top 5, and <b>higher answers score more points</b>. For <b>“name 5”</b> questions, <b>any 5 correct answers</b> count, 20 points each.</span></li>
       <li><span>The team that chose guesses first, and keeps guessing while they’re right. <b>Every round has a 2-minute timer</b>: when it runs out, the round is over.</span></li>
       <li><span>A wrong guess is a <b>strike</b>. The board opens, and the first team to shout <b>“We’ll take it!”</b> takes over. Two strikes and you’re out for that round.</span></li>
-      <li><span><b>Fast Money:</b> the leading team writes 5 quick questions and the answers are found in secret. Two players from the other team race the clock (20 and 25 seconds), and every point they score counts <b>double</b>.</span></li>
       <li><span><b>One appeal each:</b> if your team disputes an answer, play your <b>yellow card</b> (bottom right) to appeal. You get <b>one appeal per game</b>. The clock stops and you can check online to prove or disprove it. Win the appeal and you keep it; lose and it’s gone.</span></li>
       <li><span><b>Strict rule:</b> no asking AI, no phones, no looking it up during the game, except during an appeal.</span></li>
       <li><span>The team with the most points at the end wins.</span></li>
@@ -1665,173 +1704,13 @@ function renderRoundEnd(){
       <div class="stack"><h3>Points this round</h3>
         <div class="scoreline">${state.teams.map((t,i)=>`<span class="steam"><b style="color:${TEAM_COLORS[i]}">${esc(t.name)}</b> <span class="spts">+${state.roundPts[i]}</span></span>`).join('<span class="sep" aria-hidden="true">·</span>')}</div>
         <h3>Overall</h3>${scoreBar(false)}
-        <div class="row"><button class="btn-main" id="next">${last?"On to Fast Money":`Next: ${esc(state.teams[nextChooser].name)} choose`}</button></div></div>
+        <div class="row"><button class="btn-main" id="next">${last?"See the final scores":`Next: ${esc(state.teams[nextChooser].name)} choose`}</button></div></div>
     </div></div>`;
   document.getElementById("next").onclick=()=>{
-    if(last){goFastMoney();return;}
+    if(last){state.phase="final";render();return;}
     state.round++; state.chooser=nextChooser; drawOffer(); state.refreshUsed=false; state.phase="choose"; render();
   };
 }
-/* ---------- FAST MONEY (final round, like Family Feud) ----------
-   The leading team writes 5 quick questions ("Name a fruit…"). The answers are found in secret.
-   Two players from the other team play: player 1 answers all 5 in 20 seconds, then player 2 (who didn't
-   hear player 1) answers the same 5 in 25 seconds and can't repeat player 1's answers.
-   Every point they score counts DOUBLE.
-   Strict rule: nobody may use AI, phones or the internet during the game. */
-const STRICT_RULE="Strict rule: no asking AI, no phones, no looking it up during the game.";
-const FM_TIME=[20,25];   // seconds for player 1 and player 2
-const FM_QS=5;           // questions in Fast Money
-function strictHTML(){ return `<div class="callout" style="border-width:2px"><p><b>${esc(STRICT_RULE)}</b></p></div>`; }
-function matchIn(board,guess){
-  const g=norm(guess); if(!g) return -1;
-  for(let i=0;i<board.length;i++){ const a=board[i]; if([a.name,...(a.aliases||[])].some(x=>close(g,norm(x)))) return i; }
-  return -1;
-}
-function goFastMoney(){
-  const order=state.teams.map((t,i)=>({i,s:t.score})).sort((a,b)=>b.s-a.s);
-  const tie=order.length>1&&order[0].s===order[1].s;
-  state.fm={writer:tie?null:order[0].i, team:tie?null:order[order.length-1].i,
-    qs:Array(FM_QS).fill(""), boards:null, err:"", turn:0, idx:0, running:false, deadline:0,
-    ans:[Array(FM_QS).fill(null),Array(FM_QS).fill(null)], shown:0, msg:""};
-  state.phase="fmWrite"; render();
-}
-function fmNames(){ const f=state.fm; return {W:state.teams[f.writer], T:state.teams[f.team]}; }
-function renderFmWrite(){
-  const f=state.fm;
-  if(f.writer==null){
-    app.innerHTML=`<div class="stack">${scoreBar(false)}
-      <div class="panel stack" style="gap:12px"><p class="pill" style="align-self:start">Fast Money</p>
-        <h1>It’s a tie!</h1><p class="muted">Which team writes the Fast Money questions? The other team plays them.</p>
-        <div class="row">${state.teams.map((t,i)=>`<button class="btn-main" data-writer="${i}" style="background:${TEAM_COLORS[i]};color:#fff">${esc(t.name)}</button>`).join("")}</div></div></div>`;
-    app.querySelectorAll("[data-writer]").forEach(x=>x.onclick=()=>{ const w=+x.dataset.writer; f.writer=w;
-      f.team=state.teams.map((t,i)=>({i,s:t.score})).filter(o=>o.i!==w).sort((p,q)=>p.s-q.s)[0].i; render(); });
-    return;
-  }
-  const {W,T}=fmNames();
-  if(!sample){
-    app.innerHTML=`<div class="stack">${scoreBar(false)}<div class="panel stack" style="gap:12px">
-      <p class="pill" style="align-self:start">Fast Money</p><h1>Fast Money needs live answers</h1>
-      <p class="muted">Live answers are off here, so new questions can’t be answered. Connect an answer server (see ANSWER_SERVER_URL at the top of the script) to play Fast Money.</p>
-      <div class="row"><button class="btn-main" id="fmskip">Go to final scores</button></div></div></div>`;
-    document.getElementById("fmskip").onclick=()=>{state.phase="final";render();};
-    return;
-  }
-  app.innerHTML=`<div class="stack">${scoreBar(false)}
-    <div class="panel stack" style="gap:14px"><p class="pill" style="align-self:start">Fast Money</p>
-      <h1><span style="color:${TEAM_COLORS[f.writer]}">${esc(W.name)}</span>, write 5 quick questions</h1>
-      <p class="muted">Two players from the <b style="color:${TEAM_COLORS[f.team]}">${esc(T.name)}</b> answer them for <b>double</b> points. Keep them short, like “Name a fruit you peel”.</p>
-      ${strictHTML()}
-      <div class="stack" style="gap:8px">${f.qs.map((q,k)=>`<div class="row" style="flex-wrap:nowrap;align-items:center;gap:10px"><b style="width:22px">${k+1}</b>
-        <input type="text" id="fmq${k}" class="fmq" data-k="${k}" autocomplete="off" placeholder="Name something…" value="${esc(q)}"></div>`).join("")}</div>
-      ${f.err?`<p class="err">${esc(f.err)}</p>`:""}
-      <div class="row"><button class="btn-main" id="fmgo">Send the questions</button></div></div></div>`;
-  app.querySelectorAll(".fmq").forEach(x=>x.oninput=()=>{ f.qs[+x.dataset.k]=x.value; });
-  const first=document.getElementById("fmq0"); if(first&&!f.qs[0]) first.focus();
-  document.getElementById("fmgo").onclick=()=>{
-    f.qs=f.qs.map(q=>q.trim());
-    if(f.qs.some(q=>q.length<5)){ f.err="Write all 5 questions first."; render(); return; }
-    f.err=""; fmConsult();
-  };
-}
-async function fmConsult(){
-  const f=state.fm; state.phase="fmConsult"; f.err=""; render();
-  ctl=new AbortController();
-  try{
-    f.boards=await Promise.all(f.qs.map(q=>askBoard(q,5,ctl.signal)));
-    f.turn=0; f.idx=0; f.running=false; state.phase="fmPlay"; render();
-  }catch(e){
-    if(e&&e.code==="cancelled") return;
-    f.err=e&&e.code==="rate_limited"?"Too many questions right now. Wait a minute and try again.":
-          e&&e.code==="not_granted"?"Claude access wasn't allowed, so these questions can't be answered. Reload the page and allow it.":
-          "Those questions couldn’t be answered. Try again, or change a question.";
-    render();
-  }
-}
-function renderFmConsult(){
-  const f=state.fm;
-  app.innerHTML=`<div class="stack"><div class="cover">
-    ${f.err?`<p class="err">${esc(f.err)}</p><div class="row"><button class="btn-main" id="fmretry">Ask again</button><button class="btn-ghost" id="fmedit">Change the questions</button></div>`:
-    `<h2>Finding the answers to your 5 questions…</h2><p class="muted">This usually takes 10–40 seconds.</p>
-     <button class="btn-ghost" id="fmedit">Cancel and change the questions</button>`}</div></div>`;
-  const r=document.getElementById("fmretry"); if(r) r.onclick=fmConsult;
-  document.getElementById("fmedit").onclick=()=>{ctl?.abort(); state.phase="fmWrite"; render();};
-}
-/* one player's run: questions one at a time against the clock */
-function fmLeft(){ return Math.max(0,state.fm.deadline-Date.now()); }
-function renderFmPlay(){
-  const f=state.fm, {T}=fmNames(), secs=FM_TIME[f.turn];
-  if(!f.running){
-    app.innerHTML=`<div class="stack">${scoreBar(false)}<div class="panel stack" style="gap:14px">
-      <p class="pill" style="align-self:start">Fast Money · Player ${f.turn+1} of 2</p>
-      <h1><span style="color:${TEAM_COLORS[f.team]}">${esc(T.name)}</span>, player ${f.turn+1}: you have ${secs} seconds</h1>
-      <p class="muted">${f.turn===0?`Player 2 leaves the room or puts on headphones. `:`Repeat one of player 1’s answers and you’ll hear a buzz. `}Stuck? Press <b>Pass</b>.</p>
-      <div class="row"><button class="btn-main" id="fmstart">Start the clock</button></div></div></div>`;
-    document.getElementById("fmstart").onclick=()=>{ f.running=true; f.idx=0; f.msg=""; f.passes=[];
-      f.deadline=Date.now()+secs*1000; fmMusic(true); render(); };
-    return;
-  }
-  const q=f.qs[f.idx];
-  app.innerHTML=`<div class="stack">${scoreBar(false)}
-    <div class="panel stack" style="gap:14px">
-      <div class="row" style="justify-content:space-between;align-items:center"><p class="pill" style="margin:0">Fast Money · Player ${f.turn+1} · Question ${f.idx+1} of ${FM_QS}</p>
-        <span class="bigteam" id="fmclock" style="font-size:clamp(36px,6vw,56px);color:${TEAM_COLORS[f.team]}">${Math.ceil(fmLeft()/1000)}</span></div>
-      <h1 style="margin:0">${esc(q)}</h1>
-      <div class="guessrow"><input class="big" type="text" id="fmans" autocomplete="off" placeholder="Type the answer"><button class="btn-main" id="fmok">Answer</button><button class="btn-ghost" id="fmpass">Pass</button></div>
-      ${f.msg?`<p class="err pop">${esc(f.msg)}</p>`:""}
-    </div></div>`;
-  const inp=document.getElementById("fmans"); inp.focus();
-  const submit=()=>{ const v=inp.value.trim(); if(!v) return;
-    const slot=matchIn(f.boards[f.idx],v);
-    if(f.turn===1&&f.ans[0][f.idx]&&slot>=0&&f.ans[0][f.idx].slot===slot){ sfx.wrong(); f.msg="Duplicate answer! Try again."; render(); return; }
-    f.ans[f.turn][f.idx]={text:v,slot,pts:slot>=0?f.boards[f.idx][slot].points:0}; sfx.blip(); f.msg=""; fmNext(); };
-  document.getElementById("fmok").onclick=submit;
-  inp.onkeydown=e=>{ if(e.key==="Enter") submit(); };
-  document.getElementById("fmpass").onclick=()=>{ f.msg=""; fmNext(true); };
-  if(canSpeak()&&!state.voiceOff){ try{speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(q); if(voicePick) u.voice=voicePick; u.rate=1.1; speechSynthesis.speak(u);}catch(e){} }
-}
-function fmNext(passed){
-  const f=state.fm;
-  // move to the next unanswered question (passed ones come back round while time is left)
-  for(let step=1;step<=FM_QS;step++){ const k=(f.idx+step)%FM_QS; if(!f.ans[f.turn][k]){ if(k===f.idx&&!passed) break; f.idx=k; render(); return; } }
-  fmEndTurn();
-}
-function fmEndTurn(){
-  const f=state.fm; if(!f.running) return;
-  f.running=false; fmMusic(false); try{speechSynthesis.cancel();}catch(e){}
-  for(let k=0;k<FM_QS;k++) if(!f.ans[f.turn][k]) f.ans[f.turn][k]={text:"",slot:-1,pts:0};
-  if(f.turn===0){ sfx.timeup(); f.turn=1; f.idx=0; render(); }
-  else { sfx.timeup(); f.shown=0; state.phase="fmReveal"; render(); }
-}
-setInterval(()=>{ const f=state.fm; if(state.phase!=="fmPlay"||!f||!f.running) return;
-  const ms=fmLeft(), el=document.getElementById("fmclock"); if(el) el.textContent=Math.ceil(ms/1000);
-  const sec=Math.ceil(ms/1000); if(sec<=5&&sec>0&&f.lastTick!==sec){ f.lastTick=sec; sfx.tick(sec); }
-  if(ms<=0) fmEndTurn(); },200);
-function fmMusic(on){ const a=document.getElementById("bgAudio"); if(!a) return;
-  if(on&&!state.sfxOff){ try{a.currentTime=0;}catch(e){} a.play().catch(()=>{}); } else { try{a.pause();}catch(e){} } }
-function renderFmReveal(){
-  const f=state.fm, {T}=fmNames(), total=f.shown;   // f.shown = how many answers revealed (0..10)
-  const cell=(p,k)=>{ const n=p*FM_QS+k, a=f.ans[p][k];
-    if(n>=f.shown) return `<td class="muted">? ? ?</td><td></td>`;
-    return `<td>${a.text?esc(a.text):'<span class="muted">(no answer)</span>'}${a.slot>=0?` <span class="note">#${a.slot+1}</span>`:""}</td><td style="text-align:right;font-variant-numeric:tabular-nums"><b>${a.pts}</b></td>`; };
-  let sum=0; for(let n=0;n<f.shown;n++){ const p=Math.floor(n/FM_QS), k=n%FM_QS; sum+=f.ans[p][k].pts; }
-  const done=f.shown>=FM_QS*2;
-  app.innerHTML=`<div class="stack">${scoreBar(false)}
-    <div class="panel stack" style="gap:12px"><p class="pill" style="align-self:start">Fast Money · The reveal</p>
-      <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse" class="fmtable">
-        <thead><tr><th style="text-align:left">Question</th><th style="text-align:left">Player 1</th><th></th><th style="text-align:left">Player 2</th><th></th></tr></thead>
-        <tbody>${f.qs.map((q,k)=>`<tr><td>${esc(q)}</td>${cell(0,k)}${cell(1,k)}</tr>`).join("")}</tbody></table></div>
-      <p style="margin:0;font-size:20px">Fast Money points: <b>${sum}</b> × 2 = <b style="color:${TEAM_COLORS[f.team]}">${sum*2}</b> for the ${esc(T.name)}</p>
-      ${done?`<details><summary>See the top 5 for each question</summary>${f.qs.map((q,k)=>`<p style="margin:8px 0 0"><b>${esc(q)}</b><br>${f.boards[k].map((a,i)=>`${i+1}. ${esc(a.name)} (${a.points})`).join(" · ")}</p>`).join("")}</details>`:""}
-      <div class="row">${done?`<button class="btn-main" id="fmfinal">Final scores</button>`:`<button class="btn-main" id="fmshow">Reveal the next answer</button><button class="btn-ghost" id="fmall">Reveal all</button>`}</div>
-    </div></div>`;
-  const step=()=>{ const n=f.shown, p=Math.floor(n/FM_QS), k=n%FM_QS; (f.ans[p][k].pts>0?sfx.right:sfx.wrong)(); f.shown++; render(); };
-  const sh=document.getElementById("fmshow"); if(sh) sh.onclick=step;
-  const al=document.getElementById("fmall"); if(al) al.onclick=()=>{ f.shown=FM_QS*2; sfx.cleared(); render(); };
-  const fin=document.getElementById("fmfinal"); if(fin) fin.onclick=()=>{
-    if(!f.scored){ f.scored=true; let s=0; f.ans.forEach(r=>r.forEach(a=>s+=a.pts)); state.teams[f.team].score+=s*2; }
-    state.phase="final"; render(); };
-}
-
 function renderFinal(){
   sfx.cleared();
   const order=state.teams.map((t,i)=>({...t,i})).sort((a,b)=>b.score-a.score);
