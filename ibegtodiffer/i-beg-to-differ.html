@@ -667,7 +667,32 @@ en: [
   "Museums should always be free",
   "Nobody needs more than three pairs of shoes",
   "Rock 'n roll music is dead",
-  "Most influencers are talentless"
+  "Most influencers are talentless",
+  "Pavlova is better than Christmas pudding",
+  "Father Christmas, Santa Claus or whoever should be cancelled",
+  "Summer holidays are too short",
+  "Secret Santa should be banned",
+  "Leftovers are better than Christmas lunch",
+  "Christmas lunch should be a barbecue",
+  "Resolutions don't work",
+  "New Year's resolutions are bound to fail",
+  "I will keep my New Year's resolution this year",
+  "Fireworks are a waste of money",
+  "Christmas food sucks",
+  "Christmas is too commercial",
+  "Christmas carols are annoying",
+  "Christmas decorations should come down on Boxing Day",
+  "Kids get too many presents at Christmas",
+  "Boxing Day sales are a rip-off",
+  "Christmas crackers are a waste of money",
+  "Ham is better than turkey",
+  "New Year's Eve is overrated",
+  "Staying home on New Year's Eve beats going out",
+  "You should never open a gift in front of the giver",
+  "Family gatherings are always fun",
+  "If you don't like the food your loved one has cooked, you should tell them",
+  "There is no such thing as too much chocolate",
+  "Nannies deserve lobster salad"
 ],
 es: [
   "Los gatos son malvados",
@@ -730,9 +755,45 @@ es: [
   "Los museos siempre deberían ser gratuitos",
   "Nadie necesita más de tres pares de zapatos",
   "El rock está muerto",
-  "La mayoría de los influencers no tiene talento"
+  "La mayoría de los influencers no tiene talento",
+  "La pavlova es mejor que el pudín de Navidad",
+  "Habría que cancelar a Papá Noel, Santa Claus o quien sea",
+  "Las vacaciones de verano son demasiado cortas",
+  "El amigo secreto debería prohibirse",
+  "Las sobras son mejores que la cena de Navidad",
+  "La cena de Navidad debería ser un asado",
+  "Los propósitos de Año Nuevo no sirven",
+  "Los propósitos de Año Nuevo están destinados al fracaso",
+  "Este año sí voy a cumplir mi propósito de Año Nuevo",
+  "Los fuegos artificiales son un desperdicio de dinero",
+  "La comida de Navidad es horrible",
+  "La Navidad se ha vuelto demasiado comercial",
+  "Los villancicos son insoportables",
+  "Los adornos de Navidad hay que quitarlos al día siguiente",
+  "Los niños reciben demasiados regalos en Navidad",
+  "Las ofertas de después de Navidad son un engaño",
+  "Los adornos navideños son un desperdicio de dinero",
+  "El jamón es mejor que el pavo",
+  "La fiesta de Año Nuevo está sobrevalorada",
+  "Quedarse en casa en Año Nuevo es mejor que salir",
+  "Nunca hay que abrir un regalo delante de quien lo dio",
+  "Las reuniones familiares siempre son divertidas",
+  "Si a uno no le gusta la comida que cocinó un ser querido, debería decírselo",
+  "Nunca hay demasiado chocolate",
+  "Las niñeras se merecen ensalada de langosta"
 ]
 };
+
+/* The two lists above are kept in the same order, line for line, so a card can
+   switch language in the middle of a game. A Spanish line with no English partner
+   goes in ES_ONLY. Statements people type in themselves stay as they wrote them. */
+const ES_ONLY = ["Las fiestas de quince años son un gasto innecesario"];
+function translateStatement(text, from, to){
+  if(from === to) return text;
+  const list = code => code === "es" ? STARTERS.es.filter(x => !ES_ONLY.includes(x)) : STARTERS[code];
+  const i = list(from).indexOf(text);
+  return i >= 0 && list(to)[i] ? list(to)[i] : text;
+}
 
 /* ======================================================================
    INTERFACE TEXT. {name} style placeholders are filled in by t().
@@ -1319,8 +1380,17 @@ function applyStatic(){
 }
 function setLang(next){
   if(!I18N[next]) return;
-  const before = I18N[lang].names;
+  const before = I18N[lang].names, from = lang;
   lang = next;
+  // a game in progress follows the new language: the cards on the table, the card being argued,
+  // the cards already played, the score table and the default guest names
+  const tr = x => translateStatement(x, from, lang);
+  state.board.forEach(p => { p.text = tr(p.text); });
+  state.used = state.used.map(tr);
+  const rename = n => { const i = before.indexOf(n); return i >= 0 ? defaultNames()[i] : n; };
+  state.names = state.names.map(rename);
+  state.history.forEach(h => { h.text = tr(h.text); h.name = rename(h.name); });
+  if(state.last && typeof state.last === "object") state.last.name = rename(state.last.name);
   try{ localStorage.setItem(LANG_KEY, lang); }catch(e){}
   // keep the address in step, so a copied link, the QR code or a share opens in this language
   try{
@@ -1332,9 +1402,12 @@ function setLang(next){
   for(let i=0;i<4;i++){ const inp = $("name"+i); if(!inp.value.trim() || inp.value === before[i]) inp.value = defaultNames()[i]; }
   pool = loadPool(); renderEditor();
   applyStatic(); drawQR(); paintShare();
-  // refresh whatever is on screen (cards already on the table keep their statements; "Lay fresh cards" deals new-language ones)
+  // refresh whatever is on screen
   if(state.screen !== "setup") renderPods();
-  if(state.screen === "board") fillBoardText();
+  if(state.screen === "board"){
+    document.querySelectorAll("#board .plaque:not(.info) .txt").forEach((el,i) => { if(state.board[i]) el.textContent = state.board[i].text; });
+    fillBoardText();
+  }
   else if(state.screen === "turn") renderTurn();
   else if(state.screen === "card") fillCardText();
   else if(state.screen === "final") fillFinal();
