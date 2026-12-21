@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<!-- Google: consent defaults, AdSense and Analytics, the same on every Koalaspies page -->
+  <meta name="google-adsense-account" content="ca-pub-7047447363586796">
+  <!-- Consent Mode v2 (same as modernenglish.au): ad and analytics cookies start "denied" for
+       visitors in the EEA, UK and Switzerland until they accept Google's consent message
+       (AdSense › Privacy & messaging). Everyone else starts "granted". -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied',
+      region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'],
+      wait_for_update: 500
+    });
+    gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
+  </script>
+  <!-- Google AdSense (same account as modernenglish.au) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7047447363586796"
+          crossorigin="anonymous"></script>
+  <!-- Google Analytics (Koalaspies' own property) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-355ESVVE6D"></script>
+  <script>
+    gtag('js', new Date());
+    gtag('config', 'G-355ESVVE6D');
+  </script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2718%27 fill=%27%231b1d20%27/%3E%3Ctext x=%2750%27 y=%2774%27 font-size=%2770%27 text-anchor=%27middle%27 fill=%27%23e8f7f2%27 font-family=%27serif%27%3E%C3%B1%3C/text%3E%3C/svg%3E">
+<title>Reflexive or Not? Spanish Game: Despierta or Se Despierta (Advanced 1) | Koalaspies</title>
+<meta name="description" content="Free Spanish game: choose the reflexive or non-reflexive verb. Despierta or se despierta, parece or se parece, volvió or se volvió, me aburre or me aburro. Level 13 of 14." />
+<link rel="canonical" href="https://koalaspies-games.site/Spanish/spanish-level-13.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Koalaspies" />
+<meta property="og:title" content="Reflexive or Not? Spanish Game: Despierta or Se Despierta (Advanced 1)" />
+<meta property="og:description" content="Free Spanish game: choose the reflexive or non-reflexive verb. Despierta or se despierta, parece or se parece, volvió or se volvió, me aburre or me aburro. Level 13 of 14." />
+<meta property="og:url" content="https://koalaspies-games.site/Spanish/spanish-level-13.html" />
+<meta property="og:image" content="https://koalaspies-games.site/share-revision.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<style>
+:root {
+  --bg:#e7e9ec;          /* brushed silver */
+  --card:#e8f7f2;        /* unchanged: the square you liked */
+  --face:#fdfdfd;        /* symbol cards */
+  --accent:#a5673f;      /* copper */
+  --accent-dark:#8a5333; /* copper, pressed */
+  --ink:#1b1d20;         /* near black */
+  --muted:#868c94;       /* grey */
+  --line:#c3c9d0;        /* silver rule */
+  --tile:#f4b6c2;        /* original tile accent - unchanged */
+}
+
+*, *::before, *::after { box-sizing:border-box; }
+
+/* ===== Background Video ===== */
+#bgVideo {
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-1;
+  opacity:0.35;
+  pointer-events:none;
+}
+
+/* ===== Layout ===== */
+html { -webkit-text-size-adjust:100%; }
+
+body {
+  margin:0;
+  font-family:"Helvetica Neue", Helvetica, system-ui, -apple-system, "Segoe UI", Roboto, Arial,
+    "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP",
+    "MS PGothic", Meiryo, sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  min-height:100svh;
+  overflow-x:hidden;
+  padding-left:env(safe-area-inset-left);
+  padding-right:env(safe-area-inset-right);
+}
+
+.topbar { width:100%; text-align:center; padding-top:.6rem; }
+
+.brand {
+  font-weight:700;
+  letter-spacing:2.5px;
+  font-size:clamp(.68rem, 2.4vw, .9rem);
+  color:var(--accent);
+  text-transform:uppercase;
+  text-decoration:none;
+  display:inline-block;
+  padding:.35rem .5rem;      /* a comfortable tap target */
+}
+.brand:hover { color:var(--accent-dark); }
+
+/* ===== About this game + links to other games ===== */
+.about {
+  width:100%;
+  max-width:640px;
+  margin:0 auto;
+  padding:.4rem 1rem 1.2rem;
+  text-align:center;
+  font-size:clamp(.78rem, 2.6vw, .95rem);
+  line-height:1.5;
+}
+.about h2 {
+  font-size:clamp(.9rem, 3vw, 1.1rem);
+  font-weight:600;
+  margin:.6rem 0 .3rem;
+}
+.about p { margin:.3rem 0; }
+.about nav { margin-top:.7rem; }
+.about nav a {
+  display:inline-block;
+  margin:.2rem .5rem;
+  color:var(--accent-dark);
+  font-weight:600;
+}
+footer .back {
+  color:var(--accent);
+  font-weight:600;
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+}
+footer .back:hover { color:var(--accent-dark); text-decoration:underline; }
+@media (max-width:480px) { .brand-sub { display:none; } }
+
+/* Shown as a small preview on the kanji main page: keep it to the game. */
+html.embedded .about, html.embedded footer .back { display:none; }
+
+main {
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  width:100%;
+  padding:.5rem .6rem 1rem;
+  text-align:center;
+}
+
+h1 {
+  color:var(--ink);
+  font-weight:600;
+  letter-spacing:.5px;
+  margin:.6rem 0 .3rem;
+  font-size:clamp(1.05rem, 4.2vw, 1.75rem);
+}
+
+p.intro {
+  max-width:640px;
+  margin:.2rem auto .4rem;
+  opacity:.9;
+  font-size:clamp(.78rem, 2.6vw, 1rem);
+  line-height:1.4;
+}
+
+#progress {
+  font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size:clamp(.64rem, 2.1vw, .8rem);
+  color:var(--muted);
+  letter-spacing:.6px;
+  text-transform:uppercase;
+}
+
+#status {
+  min-height:1.4em;
+  margin-top:.7rem;
+  color:var(--accent);
+  font-weight:600;
+  font-size:clamp(.82rem, 2.8vw, 1rem);
+}
+
+/* ===== 12-card board: 4 across, 3 down, always square ===== */
+#game {
+  display:grid;
+  grid-template-columns:repeat(4, 1fr);
+  gap:clamp(5px, 1.4vw, 14px);
+  width:min(96vw, 640px, calc(56svh * 1.34));
+  margin:clamp(10px, 2vw, 20px) auto 0;
+}
+
+.card {
+  aspect-ratio:1 / 1;
+  background:var(--card);
+  border:2px solid var(--tile);
+  border-radius:clamp(7px, 1.6vw, 14px);
+  padding:clamp(3px, 1.2vw, 10px);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  font-size:clamp(.95rem, 3.6vw, 1.6rem);
+  line-height:1.25;
+  text-align:center;
+  overflow-wrap:anywhere;
+  hyphens:auto;
+  user-select:none;
+  -webkit-tap-highlight-color:transparent;
+  transition:background .3s, color .3s;
+}
+
+/* Symbol cards stay face up */
+.card.symbol {
+  background:#ffffff;
+  color:var(--ink);
+  font-size:clamp(1.7rem, 7.5vw, 3.1rem);
+  font-weight:500;
+  line-height:1;
+  letter-spacing:0;
+}
+
+.card.symbol .z {
+  font-size:clamp(.46rem, 1.6vw, .72rem);
+  font-weight:600;
+  letter-spacing:.3px;
+  text-transform:uppercase;
+  color:var(--muted);
+  line-height:1.1;
+  margin-bottom:.35em;
+}
+
+.card.symbol.selected { background:var(--tile); color:#000; }
+.card.symbol.selected .z { color:#000; }
+
+.card.flipped { background:var(--tile); color:#000; }
+
+.card.matched {
+  background:#d1ffd1;
+  color:#000;
+  cursor:default;
+}
+
+.card.matched .z { color:#000; }
+
+/* ===== Button ===== */
+button.reset {
+  margin-top:.9rem;
+  padding:clamp(.55rem,2vw,.8rem) clamp(1rem,4vw,1.4rem);
+  background:var(--accent);
+  border:none;
+  border-radius:6px;
+  font-weight:600;
+  cursor:pointer;
+  color:#fff;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  font-size:clamp(.8rem, 2.8vw, 1rem);
+  min-height:44px;
+  transition:transform .06s ease, background .2s ease;
+}
+
+button.reset:hover { background:var(--accent-dark); transform:translateY(-1px); }
+button.reset:active { transform:translateY(0); }
+
+/* ===== Footer ===== */
+footer {
+  width:100%;
+  text-align:center;
+  background:var(--bg);
+  color:var(--muted);
+  padding:.8rem 0 calc(.8rem + env(safe-area-inset-bottom));
+  border-top:1px solid var(--line);
+  font-size:clamp(.68rem, 2.2vw, .9rem);
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:center;
+  gap:.2rem 1.4rem;
+}
+
+/* Landscape phones: keep the whole board on screen */
+@media (max-height:520px) and (orientation:landscape) {
+  h1 { font-size:1rem; margin:.3rem 0 .15rem; }
+  p.intro { display:none; }
+  #game { width:min(92vw, calc(72svh * 1.34)); }
+  button.reset { margin-top:.5rem; }
+}
+
+/* ===== QR code: top-left, tap to enlarge for a classroom ===== */
+.topbar { position:relative; }
+
+.qr-mini {
+  position:absolute;
+  top:.2rem;
+  left:.6rem;
+  width:38px;
+  height:38px;
+  padding:3px;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:7px;
+  line-height:0;
+  cursor:pointer;
+  transition:transform .15s ease, border-color .15s ease;
+}
+.qr-mini:hover { transform:scale(1.08); border-color:var(--accent); }
+.qr-mini img { width:100%; height:100%; display:block; }
+
+.qr-overlay {
+  position:fixed;
+  inset:0;
+  z-index:60;
+  display:none;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  padding:20px;
+  text-align:center;
+  background:rgba(27,29,32,.9);
+}
+.qr-overlay.open { display:flex; }
+.qr-overlay img {
+  width:min(58vmin,280px);
+  height:min(58vmin,280px);
+  background:#fff;
+  padding:10px;
+  border-radius:12px;
+}
+.qr-overlay p { margin:0; color:#f2f2f2; font-size:.85rem; max-width:34ch; line-height:1.5; }
+.qr-overlay code { display:block; margin-top:4px; color:#e6c2a6; font-size:.72rem; word-break:break-all; }
+
+@media (max-width:480px) {
+  .qr-mini { width:32px; height:32px; left:.4rem; }
+}
+
+/* ===== Sound toggle: top-right, mirroring the QR code on the left ===== */
+.sound-btn {
+  position:absolute;
+  top:.2rem;
+  right:.6rem;
+  width:38px;
+  height:38px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:0;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:7px;
+  cursor:pointer;
+  font-size:1.1rem;
+  line-height:1;
+  color:var(--ink);
+  transition:transform .15s ease, border-color .15s ease, opacity .15s ease;
+}
+.sound-btn:hover { transform:scale(1.08); border-color:var(--accent); }
+.sound-btn[data-on="false"] { opacity:.5; }
+.sound-btn[hidden] { display:none; }
+
+/* Spoken card gets a brief ring so it is obvious which one is being read */
+.card.speaking { box-shadow:0 0 0 3px rgba(165,103,63,.45); }
+
+@media (max-width:480px) {
+  .sound-btn { width:32px; height:32px; right:.4rem; font-size:1rem; }
+}
+
+/* ===== Spanish: words, not single characters ===== */
+#game { grid-template-columns:repeat(4, minmax(0, 1fr)); }
+.card { overflow-wrap:anywhere; word-break:normal; hyphens:manual; }
+.card.symbol { font-size:clamp(.92rem, 3.7vw, 1.55rem); font-weight:600; line-height:1.15; }
+.card.symbol.long { font-size:clamp(.7rem, 2.75vw, 1.2rem); }
+.card.symbol.xlong { font-size:clamp(.6rem, 2.35vw, 1.1rem); }
+.card.symbol.sent { font-size:clamp(.56rem, 2.15vw, .98rem); line-height:1.2; }
+.card.symbol .z.zl { text-transform:none; letter-spacing:0; font-size:clamp(.5rem, 1.75vw, .76rem); }
+.card.symbol .blank { width:1.3em; margin:0 .2em; }
+.card.word.long { font-size:clamp(.74rem, 2.9vw, 1.25rem); }
+.card.symbol .w { display:block; }
+.card.symbol .blank {
+  display:inline-block; width:1.6em; border-bottom:2px solid var(--muted);
+  vertical-align:.15em;
+}
+.card.symbol.selected .blank { border-color:#000; }
+.card.word { font-size:clamp(1.05rem, 4.4vw, 1.9rem); font-weight:600; }
+.card.word.matched { font-size:clamp(.74rem, 2.9vw, 1.2rem); line-height:1.15; }
+.tip { font-style:italic; }
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "applicationCategory": "EducationalApplication",
+   "genre": "Spanish language learning game",
+   "operatingSystem": "Any (runs in a web browser)",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "AUD"
+   },
+   "name": "Reflexive or Not? Spanish Game: Despierta or Se Despierta (Advanced 1)",
+   "url": "https://koalaspies-games.site/Spanish/spanish-level-13.html",
+   "description": "Free Spanish game: choose the reflexive or non-reflexive verb. Despierta or se despierta, parece or se parece, volvió or se volvió, me aburre or me aburro. Level 13 of 14.",
+   "inLanguage": "en-AU",
+   "isAccessibleForFree": true,
+   "image": "https://koalaspies-games.site/share-revision.jpg",
+   "author": {
+    "@type": "Person",
+    "name": "Justine Leigh Kelly",
+    "url": "https://koalaspies-games.site/about.html"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Koalaspies",
+    "url": "https://koalaspies-games.site/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Koalaspies",
+     "item": "https://koalaspies-games.site/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Brain & Revision Games",
+     "item": "https://koalaspies-games.site/brain-revision-games.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Spanish Grammar Games",
+     "item": "https://koalaspies-games.site/Spanish/spanishgame.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Reflexive or Not? Spanish Game: Despierta or Se Despierta (Advanced 1)",
+     "item": "https://koalaspies-games.site/Spanish/spanish-level-13.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+
+<body>
+
+<!-- ===== Background Video ===== -->
+<!-- Optional background video. To use one, drop the file in beside this page and
+     uncomment the <source> line below. -->
+<video id="bgVideo" autoplay muted loop playsinline>
+  <!-- <source src="YOUR-VIDEO.mp4" type="video/mp4"> -->
+</video>
+
+<div class="topbar" role="banner">
+  <button class="sound-btn" id="soundBtn" data-on="true"
+          aria-label="Turn the spoken Spanish off" title="Sound on: Spanish is spoken aloud">
+    <span id="soundIcon" aria-hidden="true">&#128266;</span>
+  </button>
+  <button class="qr-mini" id="qrMini" aria-label="Show QR code for this game">
+    <img id="qrMiniImg" alt="">
+  </button>
+  <a class="brand" href="spanishgame.html" target="_top">Koalaspies<span class="brand-sub"> · Spanish games</span></a>
+</div>
+
+<main>
+  <h1>Reflexive or not? · Advanced 1</h1>
+  <p class="intro">Every verb comes twice in a round: once with se, once without. Choose a sentence, then find the form that fits. The small label gives the verb and the tense.</p>
+  <div id="progress"></div>
+
+  <div id="game"></div>
+  <div id="status"></div>
+
+  <button class="reset" onclick="startGame()">Play Again</button>
+</main>
+
+<section class="about">
+  <h2>About this game</h2>
+  <p>A free Spanish game for choosing between a verb and its reflexive form. Sometimes the difference is who receives the action (despierta a los niños, se despierta). Often the meaning changes completely: parece (seems), se parece a (looks like); volvió (came back), se volvió (became); llevas (carry, take), te llevas bien (get on). Each pair is dealt in the same round, so you always have to choose. The verbs come in present, preterite, imperfect, perfect and infinitive forms.</p>
+  <p class="tip">Tip: Ask who receives the action. If there is an object (a los niños, la mano, los platos), you usually don&#x27;t need se. If the subject does it to itself, or the meaning shifts, you do.</p>
+  <p>Level 13 of 14 covers 50 sentences, six each round, and a round takes a few minutes. The Spanish is spoken aloud on devices that have a Spanish voice. Play it on one shared screen as a class starter, or scan the QR code to play on a phone.</p>
+  <nav aria-label="More games">
+    <a href="spanish-level-12.html" target="_top">&larr; Level 12</a>
+    <a href="spanish-level-14.html" target="_top">Level 14 &rarr;</a>
+    <a href="../brain-revision-games.html" target="_top">Brain &amp; revision games</a>
+    <a href="../index.html" target="_top">All Koalaspies games</a>
+  </nav>
+</section>
+
+<footer>
+  <a class="back" href="spanishgame.html" target="_top">&larr; More Spanish games</a>
+  <a href="../privacy.html" target="_top">Privacy &amp; Cookies</a>
+  <span>© 2026 Justine Leigh Kelly</span>
+</footer>
+
+
+<div class="qr-overlay" id="qrOverlay">
+  <img id="qrBigImg" alt="QR code for this game">
+  <p>Scan to open this game on a phone.<code id="qrUrl"></code></p>
+  <button class="reset" id="qrClose" style="margin-top:0">Close</button>
+</div>
+
+<script>
+if (window.self !== window.top) document.documentElement.classList.add("embedded");
+
+/* ===== Pairs dealt each round. 6 pairs = 12 cards = 4 across x 3 down. ===== */
+const PAIRS_PER_ROUND = 6;
+/* No more than this many cards with the same answer in one round, so a round
+   is never all "la" (or all "hacer").                                        */
+const MAX_SAME_ANSWER = 2;
+const UNIT = "sentences";
+
+/* ===== Level 13 - Advanced 1.
+   [shown on the face-up card, answer on the hidden card, English meaning]
+   Hidden cards with the same answer are interchangeable: any "la" card matches
+   any "la" noun. Edit the list freely - nothing else needs changing.      ===== */
+const ELEMENTS = [["Ella ___ a los niños a las siete.", "despierta", "despertar(se) · present", "g0"], ["Ella ___ a las siete.", "se despierta", "despertar(se) · present", "g0"], ["Ella ___ la mano en clase.", "levanta", "levantar(se) · present", "g1"], ["Ella ___ muy temprano.", "se levanta", "levantar(se) · present", "g1"], ["Ella ___ a María.", "llama", "llamar(se) · present", "g2"], ["Ella ___ María.", "se llama", "llamar(se) · present", "g2"], ["Ellos ___ al cine los viernes.", "van", "ir(se) · present", "g3"], ["Ya es tarde, ellos ___.", "se van", "ir(se) · present", "g3"], ["Tú ___ a los niños a la escuela.", "llevas", "llevar(se) · present", "g4"], ["Tú ___ bien con tu hermano.", "te llevas", "llevar(se) · present", "g4"], ["Ella ___ cansada.", "parece", "parecer(se) · present", "g5"], ["Ella ___ a su mamá.", "se parece", "parecer(se) · present", "g5"], ["No ___ pan.", "queda", "quedar(se) · present", "g6"], ["Hoy nosotros ___ en casa.", "nos quedamos", "quedar(se) · present", "g6"], ["Yo ___ la mesa.", "pongo", "poner(se) · present", "g7"], ["Yo ___ nervioso en los exámenes.", "me pongo", "poner(se) · present", "g7"], ["Yo ___ mucho.", "lo siento", "sentir(se) · present", "g8"], ["Hoy no ___ bien.", "me siento", "sentir(se) · present", "g8"], ["Esta película ___.", "me aburre", "aburrir(se) · present", "g9"], ["En clase yo ___.", "me aburro", "aburrir(se) · present", "g9"], ["A mí ___ tu salud.", "me preocupa", "preocupar(se) · present", "g10"], ["Yo ___ por ti.", "me preocupo", "preocupar(se) · present", "g10"], ["Anoche yo ___ ocho horas.", "dormí", "dormir(se) · preterite", "g11"], ["Anoche yo ___ viendo la tele.", "me dormí", "dormir(se) · preterite", "g11"], ["Ellos ___ una fecha.", "acordaron", "acordar(se) · preterite", "g12"], ["Ellos no ___ de la fecha.", "se acordaron", "acordar(se) · preterite", "g12"], ["La empresa ___ a diez personas.", "despidió", "despedir(se) · preterite", "g13"], ["Ella ___ de todos.", "se despidió", "despedir(se) · preterite", "g13"], ["Él ___ todo.", "lo negó", "negar(se) · preterite", "g14"], ["Él ___ a ayudar.", "se negó", "negar(se) · preterite", "g14"], ["Mi papá ___ a casa tarde.", "volvió", "volver(se) · preterite", "g15"], ["Mi papá ___ muy serio.", "se volvió", "volver(se) · preterite", "g15"], ["Mi hermano ___ la cena.", "hizo", "hacer(se) · preterite", "g16"], ["Mi hermano ___ médico.", "se hizo", "hacer(se) · preterite", "g16"], ["Él ___ pizza en la cena.", "comió", "comer(se) · preterite", "g17"], ["Él solo ___ toda la pizza.", "se comió", "comer(se) · preterite", "g17"], ["La noche ___ sobre la ciudad.", "cayó", "caer(se) · preterite", "g18"], ["Mi abuela ___ en la calle.", "se cayó", "caer(se) · preterite", "g18"], ["El mesero ___ los platos.", "quitó", "quitar(se) · preterite", "g19"], ["El niño ___ los zapatos.", "se quitó", "quitar(se) · preterite", "g19"], ["Nosotros ___ las llaves.", "encontramos", "encontrar(se) · preterite", "g20"], ["Nosotros ___ con Ana en el centro.", "nos encontramos", "encontrar(se) · preterite", "g20"], ["El cura ___ ayer.", "los casó", "casar(se) · preterite", "g21"], ["Ellos ___ ayer.", "se casaron", "casar(se) · preterite", "g21"], ["Mi mamá ___ a mi hermano a las ocho.", "acostaba", "acostar(se) · imperfect", "g22"], ["De niño, yo ___ a las ocho.", "me acostaba", "acostar(se) · imperfect", "g22"], ["¿Ya ___ los platos?", "has lavado", "lavar(se) · present perfect", "g23"], ["¿Ya ___ los dientes?", "te has lavado", "lavar(se) · present perfect", "g23"], ["¿Quieres ___ la sopa?", "probar", "probar(se) · infinitive", "g24"], ["¿Puedo ___ los zapatos?", "probarme", "probar(se) · infinitive", "g24"]];
+
+const matchColors = [
+  "#ffd166","#06d6a0","#4cc9f0","#f72585","#ffb703",
+  "#90be6d","#f28482","#43aa8b","#577590","#ff9f1c",
+  "#b5179e","#00b4d8"
+];
+
+let selectedSymbol, revealedWord, lock, matchedCount, colorIndex, roundPairs;
+let deck = [];              /* indexes not yet dealt this cycle */
+let seen = new Set();       /* indexes covered so far this cycle */
+let round = 0;
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/* Deal the next six, never repeating one until the whole list has been played.
+   Keyed on the list position, because a few words appear twice on purpose
+   (la capital / el capital, hace frío / tengo frío).                          */
+function dealRound() {
+  if (seen.size >= ELEMENTS.length) { seen = new Set(); deck = []; }
+  const picked = [], deferred = [], count = {}, shownTexts = new Set();
+  let guard = 0;
+  while (picked.length < PAIRS_PER_ROUND && guard++ < 500) {
+    if (!deck.length) {
+      const all = ELEMENTS.map((_, i) => i).filter(i => !picked.includes(i) && !deferred.includes(i));
+      deck = shuffle(all.filter(i => !seen.has(i)));
+      if (!deck.length) deck = shuffle(all);
+      if (!deck.length) break;
+    }
+    const i = deck.shift();
+    /* Items sharing a group tag (4th field) are dealt together, so a learner
+       always has to choose between despierta and se despierta in one round. */
+    const g = ELEMENTS[i][3];
+    const unit = g ? ELEMENTS.map((e, k) => k).filter(k => ELEMENTS[k][3] === g) : [i];
+    if (picked.length + unit.length > PAIRS_PER_ROUND) { deferred.push(i); continue; }
+    /* Too many of one answer waits for a later round; the same word twice
+       only if the answers differ (la capital / el capital).            */
+    const c2 = Object.assign({}, count);
+    let ok = true;
+    unit.forEach(k => {
+      const [shown, answer] = ELEMENTS[k];
+      c2[answer] = (c2[answer] || 0) + 1;
+      if (c2[answer] > MAX_SAME_ANSWER || shownTexts.has(shown + "|" + answer)) ok = false;
+    });
+    if (!ok) { deferred.push(i); continue; }
+    unit.forEach(k => {
+      const [shown, answer] = ELEMENTS[k];
+      count[answer] = c2[answer];
+      shownTexts.add(shown + "|" + answer);
+      picked.push(k);
+      seen.add(k);
+      if (k !== i) { const d = deck.indexOf(k); if (d >= 0) deck.splice(d, 1); }
+    });
+  }
+  deck = shuffle(deferred.filter(k => !picked.includes(k))).concat(deck);
+  return picked.map(i => ELEMENTS[i]);
+}
+
+function startGame() {
+  const game = document.getElementById("game");
+  const status = document.getElementById("status");
+  const progress = document.getElementById("progress");
+  game.innerHTML = "";
+  status.textContent = "";
+  selectedSymbol = null; revealedWord = null; lock = false;
+  matchedCount = 0; colorIndex = 0; round++;
+
+  roundPairs = dealRound();
+  progress.textContent =
+    "Round " + round + "  ·  " + seen.size + " of " + ELEMENTS.length + " " + UNIT + " covered";
+
+  let cards = [];
+  roundPairs.forEach(([shown, answer, meaning]) => {
+    cards.push({ type: "symbol", shown, answer, meaning });
+    cards.push({ type: "word", answer });
+  });
+  cards = shuffle(cards);
+
+  cards.forEach(data => {
+    const div = document.createElement("div");
+    div.classList.add("card", data.type);
+    div.dataset.answer = data.answer;
+    if (data.type === "word" && data.answer.length > 6) div.classList.add("long");
+    div.lang = "es";
+
+    if (data.type === "symbol") {
+      const z = document.createElement("span");
+      z.className = "z";
+      z.lang = "en";
+      z.textContent = data.meaning;
+      if (data.meaning.length > 20) z.classList.add("zl");
+      const w = document.createElement("span");
+      w.className = "w";
+      const blank = document.createElement("span");
+      blank.className = "blank";
+      const [before, after] = data.shown.split("___");
+      w.append(document.createTextNode(before), blank, document.createTextNode(after));
+      const len = data.shown.replace("___", "").trim().length;
+      if (len > 20) div.classList.add("sent");
+      else if (len > 10) div.classList.add("xlong");
+      else if (len > 7) div.classList.add("long");
+      div.append(z, w);
+      div._data = data;
+    }
+
+    div.tabIndex = 0;
+    div.setAttribute("role", "button");
+    div.setAttribute("aria-label",
+      data.type === "symbol" ? data.shown.replace("___", "blank") + ", meaning " + data.meaning : "hidden answer card");
+    game.appendChild(div);
+
+    const activate = () => {
+      if (lock || div.classList.contains("matched")) return;
+      if (data.type === "symbol") {
+        if (selectedSymbol === div) { div.classList.remove("selected"); selectedSymbol = null; return; }
+        if (selectedSymbol) selectedSymbol.classList.remove("selected");
+        selectedSymbol = div;
+        div.classList.add("selected");
+      } else {
+        if (div.classList.contains("flipped")) return;
+        if (revealedWord) { revealedWord.classList.remove("flipped"); revealedWord.textContent = ""; }
+        div.classList.add("flipped");
+        div.textContent = data.answer;
+        revealedWord = div;
+        speech.say(data.answer);
+        div.classList.add("speaking");
+        setTimeout(() => div.classList.remove("speaking"), 700);
+      }
+      if (selectedSymbol && revealedWord) checkPair(status);
+    };
+    div.addEventListener("click", activate);
+    div.addEventListener("keydown", e => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); activate(); }
+    });
+  });
+}
+
+function checkPair(status) {
+  lock = true;
+  const symbol = selectedSymbol, word = revealedWord;
+  setTimeout(() => {
+    if (symbol.dataset.answer === word.dataset.answer) {
+      const c = matchColors[colorIndex++ % matchColors.length];
+      const full = symbol._data.shown.replace("___", symbol.dataset.answer);
+      [symbol, word].forEach(card => {
+        card.classList.remove("flipped", "selected");
+        card.classList.add("matched");
+        card.style.background = c;
+      });
+      /* The answer card now shows the whole phrase, and it is read out. */
+      word.textContent = full;
+      word.setAttribute("aria-label", full);
+      speech.say(full);
+      matchedCount++;
+      if (matchedCount === roundPairs.length) {
+        status.textContent = seen.size >= ELEMENTS.length ? "¡Excelente! That is every Advanced 1 sentence."
+                                                           : "¡Excelente! All matched. Play again for six new sentences.";
+      }
+    } else {
+      symbol.classList.remove("selected");
+      word.classList.remove("flipped");
+      word.textContent = "";
+    }
+    selectedSymbol = null; revealedWord = null; lock = false;
+  }, 800);
+}
+
+/* If YOUR-VIDEO.mp4 isn't there, hide the element rather than leaving a failed
+   request behind on every page load. Drop your file in and it appears again. */
+(function () {
+  const v = document.getElementById("bgVideo");
+  if (!v) return;
+  const hide = () => { v.style.display = "none"; };
+  v.addEventListener("error", hide, true);
+  v.querySelectorAll("source").forEach(s => s.addEventListener("error", hide));
+})();
+
+
+
+/* ===== QR code for this page. Reads location.href at runtime, so it picks up
+   your real domain once the file is on the server - nothing to configure.
+   Tap it to enlarge: a 38px code will not scan from the back of a room. ===== */
+(function () {
+  const mini = document.getElementById("qrMini");
+  if (!mini) return;
+  const api = "https://api.qrserver.com/v1/create-qr-code/?data=" +
+              encodeURIComponent(location.href) + "&size=";
+  document.getElementById("qrMiniImg").src = api + "120x120";
+  document.getElementById("qrBigImg").src  = api + "400x400";
+  document.getElementById("qrUrl").textContent = location.href;
+
+  const box = document.getElementById("qrOverlay");
+  mini.addEventListener("click", () => box.classList.add("open"));
+  document.getElementById("qrClose").addEventListener("click", () => box.classList.remove("open"));
+  box.addEventListener("click", e => { if (e.target === box) box.classList.remove("open"); });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") box.classList.remove("open");
+  });
+})();
+
+
+
+/* ===== Spoken Spanish =====
+   The browser's built-in speech, so there are no audio files to host. Prefers a
+   Mexican voice, then US or Latin American, then any Spanish voice. With no Spanish voice the button hides
+   rather than reading Spanish with an English accent.                         */
+const speech = (function () {
+  const synth = window.speechSynthesis;
+  let voice = null, enabled = true, warmed = false;
+  function pickVoice() {
+    if (!synth) return;
+    const vs = synth.getVoices() || [];
+    const l = v => (v.lang || "").toLowerCase().replace("_", "-");
+    voice = vs.find(v => l(v) === "es-mx")
+         || vs.find(v => l(v) === "es-us" || l(v) === "es-419")
+         || vs.find(v => l(v).startsWith("es"))
+         || null;
+  }
+  if (synth) {
+    pickVoice();
+    if (typeof synth.addEventListener === "function") {
+      synth.addEventListener("voiceschanged", () => { pickVoice(); refreshButton(); });
+    } else {
+      synth.onvoiceschanged = () => { pickVoice(); refreshButton(); };
+    }
+  }
+  return {
+    get available() { return !!synth; },
+    get hasVoice() { return !!voice; },
+    get on() { return enabled; },
+    toggle() { enabled = !enabled; if (!enabled && synth) synth.cancel(); return enabled; },
+    say(text) {
+      if (!synth || !enabled || !text || !voice) return;
+      if (!warmed) { warmed = true; try { synth.cancel(); } catch (e) {} }
+      try {
+        synth.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = voice.lang || "es-MX";
+        u.voice = voice;
+        u.rate = 0.85;
+        synth.speak(u);
+      } catch (e) {}
+    }
+  };
+})();
+
+const soundBtn  = document.getElementById("soundBtn");
+const soundIcon = document.getElementById("soundIcon");
+function refreshButton() {
+  if (!soundBtn) return;
+  if (!speech.available || !speech.hasVoice) { soundBtn.hidden = true; return; }
+  soundBtn.hidden = false;
+  soundBtn.dataset.on = String(speech.on);
+  soundIcon.innerHTML = speech.on ? "&#128266;" : "&#128263;";
+  soundBtn.setAttribute("aria-label", speech.on ? "Turn the spoken Spanish off" : "Turn the spoken Spanish on");
+  soundBtn.title = speech.on ? "Sound on: Spanish is spoken aloud" : "Sound off: tap to hear the Spanish";
+}
+if (soundBtn) soundBtn.addEventListener("click", () => { speech.toggle(); refreshButton(); });
+refreshButton();
+setTimeout(refreshButton, 400);
+setTimeout(refreshButton, 1500);
+
+startGame();
+</script>
+
+</body>
+</html>
