@@ -29,12 +29,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2718%27 fill=%27%231b1d20%27/%3E%3Ctext x=%2750%27 y=%2774%27 font-size=%2770%27 text-anchor=%27middle%27 fill=%27%23e8f7f2%27 font-family=%27serif%27%3E%C3%B1%3C/text%3E%3C/svg%3E">
 <title>Spanish Gender Game: El, La, Los or Las? Everyday Nouns (Beginner 1) | Koalaspies</title>
-<meta name="description" content="Free Spanish game: match everyday nouns to el, la, los or las. House, classroom, street, food and clothes. Level 1 of 14. No sign-up." />
+<meta name="description" content="Free Spanish game: match everyday nouns to el, la, los or las. Five themes: home, school, town, food and clothes. Level 1 of 14. No sign-up." />
 <link rel="canonical" href="https://koalaspies-games.site/Spanish/spanish-level-1.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Koalaspies" />
 <meta property="og:title" content="Spanish Gender Game: El, La, Los or Las? Everyday Nouns (Beginner 1)" />
-<meta property="og:description" content="Free Spanish game: match everyday nouns to el, la, los or las. House, classroom, street, food and clothes. Level 1 of 14. No sign-up." />
+<meta property="og:description" content="Free Spanish game: match everyday nouns to el, la, los or las. Five themes: home, school, town, food and clothes. Level 1 of 14. No sign-up." />
 <meta property="og:url" content="https://koalaspies-games.site/Spanish/spanish-level-1.html" />
 <meta property="og:image" content="https://koalaspies-games.site/share-revision.jpg" />
 <meta property="og:image:width" content="1200" />
@@ -137,7 +137,7 @@ footer .back:hover { color:var(--accent-dark); text-decoration:underline; }
 @media (max-width:480px) { .brand-sub { display:none; } }
 
 /* Shown as a small preview on the kanji main page: keep it to the game. */
-html.embedded .about, html.embedded footer .back { display:none; }
+html.embedded .about, html.embedded footer .back, html.embedded p.intro { display:none; }
 
 main {
   flex:1;
@@ -386,6 +386,17 @@ footer {
 .card.word { font-size:clamp(1.05rem, 4.4vw, 1.9rem); font-weight:600; }
 .card.word.matched { font-size:clamp(.74rem, 2.9vw, 1.2rem); line-height:1.15; }
 .tip { font-style:italic; }
+
+/* ===== Theme buttons above the board ===== */
+#themes { display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin:.3rem 0 .6rem; max-width:640px; }
+#themes button {
+  min-height:40px; padding:.35rem .8rem; border:1px solid var(--line); border-radius:6px;
+  background:#fff; color:var(--ink); font:inherit; font-weight:600; font-size:clamp(.78rem, 2.6vw, .92rem); cursor:pointer;
+}
+#themes button:hover { border-color:var(--accent); }
+#themes button[aria-pressed="true"] { background:var(--accent-dark); border-color:var(--accent-dark); color:#fff; }
+#themes button:focus-visible { outline:3px solid var(--ink); outline-offset:2px; }
+
 </style>
 <script type="application/ld+json">
 {
@@ -403,7 +414,7 @@ footer {
    },
    "name": "Spanish Gender Game: El, La, Los or Las? Everyday Nouns (Beginner 1)",
    "url": "https://koalaspies-games.site/Spanish/spanish-level-1.html",
-   "description": "Free Spanish game: match everyday nouns to el, la, los or las. House, classroom, street, food and clothes. Level 1 of 14. No sign-up.",
+   "description": "Free Spanish game: match everyday nouns to el, la, los or las. Five themes: home, school, town, food and clothes. Level 1 of 14. No sign-up.",
    "inLanguage": "en-AU",
    "isAccessibleForFree": true,
    "image": "https://koalaspies-games.site/share-revision.jpg",
@@ -474,7 +485,8 @@ footer {
 
 <main>
   <h1>El, la, los, las · Beginner 1</h1>
-  <p class="intro">Choose a noun, then turn over cards to find its article: el, la, los or las. Any matching article card will do. Every round deals six new nouns.</p>
+  <p class="intro">Choose a noun, then turn over cards to find its article: el, la, los or las. Any matching article card will do. Pick a theme and every round deals six nouns from it.</p>
+  <div id="themes" role="group" aria-label="Choose a theme"></div>
   <div id="progress"></div>
 
   <div id="game"></div>
@@ -485,7 +497,7 @@ footer {
 
 <section class="about">
   <h2>About this game</h2>
-  <p>A free Spanish game for masculine and feminine nouns. Choose a noun, shown with its English meaning, then turn over cards to find its article: el, la, los or las. The words are the ones you need first: in the house, in the classroom, in the street, food and clothing.</p>
+  <p>A free Spanish game for masculine and feminine nouns. Choose a noun, shown with its English meaning, then turn over cards to find its article: el, la, los or las. The words are the ones you need first: at home, at school, in town, food and clothes. Play one theme at a time, or choose All themes to mix them.</p>
   <p class="tip">Tip: Most nouns ending in -o are masculine and most ending in -a are feminine, but watch the ones ending in -e or a consonant: la llave, la pared, el pan, la sal.</p>
   <p>Level 1 of 14 covers 101 nouns, six each round, and a round takes a few minutes. The Spanish is spoken aloud on devices that have a Spanish voice. Play it on one shared screen as a class starter, or scan the QR code to play on a phone.</p>
   <nav aria-label="More games">
@@ -521,8 +533,53 @@ const UNIT = "nouns";
 /* ===== Level 1 - Beginner 1.
    [shown on the face-up card, answer on the hidden card, English meaning]
    Hidden cards with the same answer are interchangeable: any "la" card matches
-   any "la" noun. Edit the list freely - nothing else needs changing.      ===== */
-const ELEMENTS = [["___ cocina", "la", "kitchen"], ["___ baño", "el", "bathroom"], ["___ recámara", "la", "bedroom"], ["___ sala", "la", "living room"], ["___ cama", "la", "bed"], ["___ mesa", "la", "table"], ["___ silla", "la", "chair"], ["___ ventana", "la", "window"], ["___ puerta", "la", "door"], ["___ espejo", "el", "mirror"], ["___ lámpara", "la", "lamp"], ["___ clóset", "el", "wardrobe"], ["___ refrigerador", "el", "fridge"], ["___ horno", "el", "oven"], ["___ ducha", "la", "shower"], ["___ llave", "la", "key"], ["___ jardín", "el", "garden"], ["___ escaleras", "las", "stairs"], ["___ piso", "el", "floor"], ["___ pared", "la", "wall"], ["___ platos", "los", "plates"], ["___ vaso", "el", "glass (to drink from)"], ["___ taza", "la", "cup, mug"], ["___ tenedor", "el", "fork"], ["___ cuchara", "la", "spoon"], ["___ cuchillos", "los", "knives"], ["___ sábanas", "las", "sheets (on a bed)"], ["___ libro", "el", "book"], ["___ cuaderno", "el", "notebook"], ["___ lápiz", "el", "pencil"], ["___ pluma", "la", "pen"], ["___ borrador", "el", "eraser"], ["___ regla", "la", "ruler"], ["___ mochila", "la", "backpack"], ["___ pizarrón", "el", "board"], ["___ computadora", "la", "computer"], ["___ profesora", "la", "teacher (a woman)"], ["___ profesor", "el", "teacher (a man)"], ["___ tarea", "la", "homework"], ["___ tijeras", "las", "scissors"], ["___ diccionario", "el", "dictionary"], ["___ examen", "el", "exam"], ["___ clase", "la", "class, lesson"], ["___ página", "la", "page"], ["___ alumnos", "los", "students"], ["___ calle", "la", "street"], ["___ carro", "el", "car"], ["___ autobús", "el", "bus"], ["___ tienda", "la", "shop"], ["___ banco", "el", "bank"], ["___ semáforo", "el", "traffic lights"], ["___ farmacia", "la", "pharmacy"], ["___ hospital", "el", "hospital"], ["___ parada", "la", "bus stop"], ["___ parque", "el", "park"], ["___ plaza", "la", "town square"], ["___ puente", "el", "bridge"], ["___ estación", "la", "station"], ["___ bicicleta", "la", "bicycle"], ["___ supermercado", "el", "supermarket"], ["___ banqueta", "la", "footpath"], ["___ edificios", "los", "buildings"], ["___ señales", "las", "signs"], ["___ pan", "el", "bread"], ["___ leche", "la", "milk"], ["___ queso", "el", "cheese"], ["___ manzana", "la", "apple"], ["___ arroz", "el", "rice"], ["___ pollo", "el", "chicken"], ["___ pescado", "el", "fish (to eat)"], ["___ carne", "la", "meat"], ["___ huevos", "los", "eggs"], ["___ fruta", "la", "fruit"], ["___ café", "el", "coffee"], ["___ sopa", "la", "soup"], ["___ jugo", "el", "juice"], ["___ papas", "las", "potatoes"], ["___ tomates", "los", "tomatoes"], ["___ naranja", "la", "orange"], ["___ uvas", "las", "grapes"], ["___ ensalada", "la", "salad"], ["___ sal", "la", "salt"], ["___ galletas", "las", "biscuits"], ["___ camisa", "la", "shirt"], ["___ camiseta", "la", "T-shirt"], ["___ pantalones", "los", "trousers"], ["___ falda", "la", "skirt"], ["___ vestido", "el", "dress"], ["___ abrigo", "el", "coat"], ["___ chamarra", "la", "jacket"], ["___ zapatos", "los", "shoes"], ["___ calcetines", "los", "socks"], ["___ sombrero", "el", "hat"], ["___ gorra", "la", "cap"], ["___ suéter", "el", "jumper"], ["___ bufanda", "la", "scarf"], ["___ guantes", "los", "gloves"], ["___ botas", "las", "boots"], ["___ cinturón", "el", "belt"], ["___ lentes", "los", "glasses"], ["___ jeans", "los", "jeans"]];
+   any "la" noun. Each theme is dealt on its own. Edit the lists freely, or
+   copy a { id, name, words } block to add a theme: its button appears by
+   itself, and spanish-level-1.html#id opens straight to it.          ===== */
+const THEMES = [
+  { id: "home", name: "At home", words: [
+    ["___ cocina", "la", "kitchen"], ["___ baño", "el", "bathroom"], ["___ recámara", "la", "bedroom"], ["___ sala", "la", "living room"],
+    ["___ cama", "la", "bed"], ["___ mesa", "la", "table"], ["___ silla", "la", "chair"], ["___ ventana", "la", "window"],
+    ["___ puerta", "la", "door"], ["___ espejo", "el", "mirror"], ["___ lámpara", "la", "lamp"], ["___ clóset", "el", "wardrobe"],
+    ["___ refrigerador", "el", "fridge"], ["___ horno", "el", "oven"], ["___ ducha", "la", "shower"], ["___ llave", "la", "key"],
+    ["___ jardín", "el", "garden"], ["___ escaleras", "las", "stairs"], ["___ piso", "el", "floor"], ["___ pared", "la", "wall"],
+    ["___ platos", "los", "plates"], ["___ vaso", "el", "glass (to drink from)"], ["___ taza", "la", "cup, mug"], ["___ tenedor", "el", "fork"],
+    ["___ cuchara", "la", "spoon"], ["___ cuchillos", "los", "knives"], ["___ sábanas", "las", "sheets (on a bed)"]
+  ] },
+  { id: "school", name: "At school", words: [
+    ["___ libro", "el", "book"], ["___ cuaderno", "el", "notebook"], ["___ lápiz", "el", "pencil"], ["___ pluma", "la", "pen"],
+    ["___ borrador", "el", "eraser"], ["___ regla", "la", "ruler"], ["___ mochila", "la", "backpack"], ["___ pizarrón", "el", "board"],
+    ["___ computadora", "la", "computer"], ["___ profesora", "la", "teacher (a woman)"], ["___ profesor", "el", "teacher (a man)"], ["___ tarea", "la", "homework"],
+    ["___ tijeras", "las", "scissors"], ["___ diccionario", "el", "dictionary"], ["___ examen", "el", "exam"], ["___ clase", "la", "class, lesson"],
+    ["___ página", "la", "page"], ["___ alumnos", "los", "students"]
+  ] },
+  { id: "town", name: "In town", words: [
+    ["___ calle", "la", "street"], ["___ carro", "el", "car"], ["___ autobús", "el", "bus"], ["___ tienda", "la", "shop"],
+    ["___ banco", "el", "bank"], ["___ semáforo", "el", "traffic lights"], ["___ farmacia", "la", "pharmacy"], ["___ hospital", "el", "hospital"],
+    ["___ parada", "la", "bus stop"], ["___ parque", "el", "park"], ["___ plaza", "la", "town square"], ["___ puente", "el", "bridge"],
+    ["___ estación", "la", "station"], ["___ bicicleta", "la", "bicycle"], ["___ supermercado", "el", "supermarket"], ["___ banqueta", "la", "footpath"],
+    ["___ edificios", "los", "buildings"], ["___ señales", "las", "signs"]
+  ] },
+  { id: "food", name: "Food", words: [
+    ["___ pan", "el", "bread"], ["___ leche", "la", "milk"], ["___ queso", "el", "cheese"], ["___ manzana", "la", "apple"],
+    ["___ arroz", "el", "rice"], ["___ pollo", "el", "chicken"], ["___ pescado", "el", "fish (to eat)"], ["___ carne", "la", "meat"],
+    ["___ huevos", "los", "eggs"], ["___ fruta", "la", "fruit"], ["___ café", "el", "coffee"], ["___ sopa", "la", "soup"],
+    ["___ jugo", "el", "juice"], ["___ papas", "las", "potatoes"], ["___ tomates", "los", "tomatoes"], ["___ naranja", "la", "orange"],
+    ["___ uvas", "las", "grapes"], ["___ ensalada", "la", "salad"], ["___ sal", "la", "salt"], ["___ galletas", "las", "biscuits"]
+  ] },
+  { id: "clothes", name: "Clothes", words: [
+    ["___ camisa", "la", "shirt"], ["___ camiseta", "la", "T-shirt"], ["___ pantalones", "los", "trousers"], ["___ falda", "la", "skirt"],
+    ["___ vestido", "el", "dress"], ["___ abrigo", "el", "coat"], ["___ chamarra", "la", "jacket"], ["___ zapatos", "los", "shoes"],
+    ["___ calcetines", "los", "socks"], ["___ sombrero", "el", "hat"], ["___ gorra", "la", "cap"], ["___ suéter", "el", "jumper"],
+    ["___ bufanda", "la", "scarf"], ["___ guantes", "los", "gloves"], ["___ botas", "las", "boots"], ["___ cinturón", "el", "belt"],
+    ["___ lentes", "los", "glasses"], ["___ jeans", "los", "jeans"]
+  ] },
+];
+/* "All themes" mixes every list above. */
+THEMES.push({ id: "all", name: "All themes", words: THEMES.flatMap(t => t.words) });
+
+let theme = THEMES.find(t => "#" + t.id === location.hash) || THEMES[0];
+let ELEMENTS = theme.words;   /* the words in play: one theme at a time */
 
 const matchColors = [
   "#ffd166","#06d6a0","#4cc9f0","#f72585","#ffb703",
@@ -684,7 +741,7 @@ function checkPair(status) {
       speech.say(full);
       matchedCount++;
       if (matchedCount === roundPairs.length) {
-        status.textContent = seen.size >= ELEMENTS.length ? "¡Muy bien! That is every Beginner 1 noun."
+        status.textContent = seen.size >= ELEMENTS.length ? "¡Muy bien! That is every noun in “" + theme.name + "”. Try another theme."
                                                            : "¡Muy bien! All matched. Play again for six new nouns.";
       }
     } else {
@@ -790,6 +847,37 @@ if (soundBtn) soundBtn.addEventListener("click", () => { speech.toggle(); refres
 refreshButton();
 setTimeout(refreshButton, 400);
 setTimeout(refreshButton, 1500);
+
+/* ===== Theme buttons: each theme has its own deck, rounds and link ===== */
+function setTheme(t) {
+  if (lock) return;                       /* wait for the last pair to settle */
+  theme = t; ELEMENTS = t.words;
+  deck = []; seen = new Set(); round = 0;
+  history.replaceState(null, "", "#" + t.id);
+  /* the QR code opens the theme on screen */
+  const qr = "https://api.qrserver.com/v1/create-qr-code/?data=" + encodeURIComponent(location.href) + "&size=";
+  document.getElementById("qrMiniImg").src = qr + "120x120";
+  document.getElementById("qrBigImg").src = qr + "400x400";
+  document.getElementById("qrUrl").textContent = location.href;
+  markTheme();
+  startGame();
+}
+function markTheme() {
+  document.querySelectorAll("#themes button").forEach((b, i) =>
+    b.setAttribute("aria-pressed", String(THEMES[i] === theme)));
+}
+THEMES.forEach(t => {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.textContent = t.name;
+  b.addEventListener("click", () => setTheme(t));
+  document.getElementById("themes").appendChild(b);
+});
+window.addEventListener("hashchange", () => {
+  const t = THEMES.find(x => "#" + x.id === location.hash);
+  if (t && t !== theme) setTheme(t);
+});
+markTheme();
 
 startGame();
 </script>
